@@ -1,294 +1,294 @@
-[08:03:03] fetch start; 40 tickers, 34 FRED series
-[08:03:09]    (prices/bulk took 6.4s)
-[08:03:09] yfinance bulk: 40/40 tickers
-[08:03:09] prices/QQQ: ok source=yfinance rows=6976 last_date=2026-12-01
-[08:03:09]    (prices/QQQ took 0.1s)
-[08:03:09] prices/IVV: ok source=yfinance rows=6673 last_date=2026-12-01
-[08:03:09]    (prices/IVV took 0.1s)
-[08:03:09] prices/TQQQ: ok source=yfinance rows=4227 last_date=2026-12-01
-[08:03:09]    (prices/TQQQ took 0.0s)
-[08:03:09] prices/SPY: ok source=yfinance rows=8518 last_date=2026-12-01
-[08:03:10]    (prices/SPY took 0.1s)
-[08:03:10] prices/XLK: ok source=yfinance rows=7148 last_date=2026-12-01
-[08:03:10]    (prices/XLK took 0.1s)
-[08:03:10] prices/XLY: ok source=yfinance rows=7028 last_date=2026-12-01
-[08:03:10]    (prices/XLY took 0.1s)
-[08:03:10] prices/XLC: ok source=yfinance rows=2125 last_date=2026-12-01
-[08:03:10]    (prices/XLC took 0.0s)
-[08:03:10] prices/XLF: ok source=yfinance rows=7148 last_date=2026-12-01
-[08:03:10]    (prices/XLF took 0.1s)
-[08:03:10] prices/XLV: ok source=yfinance rows=7028 last_date=2026-12-01
-[08:03:10]    (prices/XLV took 0.1s)
-[08:03:10] prices/XLI: ok source=yfinance rows=7148 last_date=2026-12-01
-[08:03:10]    (prices/XLI took 0.1s)
-[08:03:10] prices/XLE: ok source=yfinance rows=7028 last_date=2026-12-01
-[08:03:10]    (prices/XLE took 0.1s)
-[08:03:10] prices/XLP: ok source=yfinance rows=7028 last_date=2026-12-01
-[08:03:10]    (prices/XLP took 0.1s)
-[08:03:10] prices/XLU: ok source=yfinance rows=7028 last_date=2026-12-01
-[08:03:10]    (prices/XLU took 0.1s)
-[08:03:10] prices/XLRE: ok source=yfinance rows=2803 last_date=2026-12-01
-[08:03:10]    (prices/XLRE took 0.0s)
-[08:03:10] prices/XLB: ok source=yfinance rows=7028 last_date=2026-12-01
-[08:03:10]    (prices/XLB took 0.1s)
-[08:03:10] prices/RSP: ok source=yfinance rows=5935 last_date=2026-12-01
-[08:03:10]    (prices/RSP took 0.1s)
-[08:03:10] prices/QQQE: ok source=yfinance rows=3696 last_date=2026-12-01
-[08:03:10]    (prices/QQQE took 0.0s)
-[08:03:10] prices/SPHB: ok source=yfinance rows=3983 last_date=2026-12-01
-[08:03:10]    (prices/SPHB took 0.0s)
-[08:03:10] prices/SPLV: ok source=yfinance rows=3984 last_date=2026-12-01
-[08:03:10]    (prices/SPLV took 0.0s)
-[08:03:10] prices/SMH: ok source=yfinance rows=6663 last_date=2026-12-01
-[08:03:10]    (prices/SMH took 0.1s)
-[08:03:10] prices/IWM: ok source=yfinance rows=6668 last_date=2026-12-01
-[08:03:10]    (prices/IWM took 0.1s)
-[08:03:10] prices/HYG: ok source=yfinance rows=4943 last_date=2026-12-01
-[08:03:10]    (prices/HYG took 0.0s)
-[08:03:10] prices/IEF: ok source=yfinance rows=6125 last_date=2026-12-01
-[08:03:10]    (prices/IEF took 0.1s)
-[08:03:11] prices/UUP: ok source=yfinance rows=4971 last_date=2026-12-01
-[08:03:11]    (prices/UUP took 0.0s)
-[08:03:11] prices/TLT: ok source=yfinance rows=6125 last_date=2026-12-01
-[08:03:11]    (prices/TLT took 0.1s)
-[08:03:11] prices/GLD: ok source=yfinance rows=5543 last_date=2026-12-01
-[08:03:11]    (prices/GLD took 0.0s)
-[08:03:11] prices/QLD: ok source=yfinance rows=5144 last_date=2026-12-01
-[08:03:11]    (prices/QLD took 0.0s)
-[08:03:11] prices/SSO: ok source=yfinance rows=5144 last_date=2026-12-01
-[08:03:11]    (prices/SSO took 0.0s)
-[08:03:11] prices/UPRO: ok source=yfinance rows=4386 last_date=2026-12-01
-[08:03:11]    (prices/UPRO took 0.0s)
-[08:03:11] prices/BIL: ok source=yfinance rows=4994 last_date=2026-12-01
-[08:03:11]    (prices/BIL took 0.0s)
-[08:03:11] prices/GC=F: ok source=yfinance rows=6589 last_date=2026-12-01
-[08:03:11]    (prices/GC=F took 0.1s)
-[08:03:11] prices/DIA: ok source=yfinance rows=7262 last_date=2026-12-01
-[08:03:11]    (prices/DIA took 0.1s)
-[08:03:11] prices/^VIX: ok source=yfinance rows=9300 last_date=2026-12-01
-[08:03:11]    (prices/^VIX took 0.1s)
-[08:03:11] prices/^VXN: ok source=yfinance rows=6503 last_date=2026-12-01
-[08:03:11]    (prices/^VXN took 0.1s)
-[08:03:11] prices/^NDX: ok source=yfinance rows=10450 last_date=2026-12-01
-[08:03:11]    (prices/^NDX took 0.1s)
-[08:03:11] prices/^GSPC: ok source=yfinance rows=24847 last_date=2026-12-01
-[08:03:11]    (prices/^GSPC took 0.2s)
-[08:03:11] prices/^MOVE: ok source=yfinance rows=5947 last_date=2026-12-01
-[08:03:11]    (prices/^MOVE took 0.0s)
-[08:03:12] prices/^IRX: ok source=yfinance rows=16714 last_date=2026-12-01
-[08:03:12]    (prices/^IRX took 0.1s)
-[08:03:12] prices/^TNX: ok source=yfinance rows=16217 last_date=2026-12-01
-[08:03:12]    (prices/^TNX took 0.1s)
-[08:03:12] prices/^DJI: ok source=yfinance rows=8791 last_date=2026-12-01
-[08:03:12]    (prices/^DJI took 0.1s)
-[08:03:12] FRED via fredgraph.csv (no FRED_API_KEY secret set)
-[08:03:28] fred/DGS10: kept_previous 
-[08:03:28]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
-[08:03:28]    (fred/DGS10 took 16.6s)
-[08:03:45] fred/DGS2: kept_previous 
-[08:03:45]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
-[08:03:45]    (fred/DGS2 took 16.6s)
-[08:04:01] fred/DGS1: kept_previous 
-[08:04:01]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
-[08:04:01]    (fred/DGS1 took 16.6s)
-[08:04:01] fred/DGS6MO: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/DGS6MO took 0.0s)
-[08:04:01] fred/DGS3MO: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/DGS3MO took 0.0s)
-[08:04:01] fred/DTB3: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/DTB3 took 0.0s)
-[08:04:01] fred/DFII10: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/DFII10 took 0.0s)
-[08:04:01] fred/T10Y2Y: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/T10Y2Y took 0.0s)
-[08:04:01] fred/T10Y3M: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/T10Y3M took 0.0s)
-[08:04:01] fred/T10YIE: failed 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/T10YIE took 0.0s)
-[08:04:01] fred/T5YIFR: failed 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/T5YIFR took 0.0s)
-[08:04:01] fred/BAMLH0A0HYM2: failed 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/BAMLH0A0HYM2 took 0.0s)
-[08:04:01] fred/BAMLC0A0CM: failed 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/BAMLC0A0CM took 0.0s)
-[08:04:01] fred/VIXCLS: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/VIXCLS took 0.0s)
-[08:04:01] fred/DTWEXBGS: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/DTWEXBGS took 0.0s)
-[08:04:01] fred/DCOILWTICO: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:01]    (fred/DCOILWTICO took 0.0s)
-[08:04:01] fred/DFF: kept_previous 
-[08:04:01]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/DFF took 0.0s)
-[08:04:02] fred/WALCL: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/WALCL took 0.0s)
-[08:04:02] fred/WTREGEN: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/WTREGEN took 0.0s)
-[08:04:02] fred/RRPONTSYD: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/RRPONTSYD took 0.0s)
-[08:04:02] fred/NFCI: kept_previous 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/NFCI took 0.0s)
-[08:04:02] fred/ICSA: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/ICSA took 0.0s)
-[08:04:02] fred/CCSA: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/CCSA took 0.0s)
-[08:04:02] fred/UMCSENT: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/UMCSENT took 0.0s)
-[08:04:02] fred/MICH: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/MICH took 0.0s)
-[08:04:02] fred/GASREGW: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/GASREGW took 0.0s)
-[08:04:02] fred/CPIAUCSL: kept_previous 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/CPIAUCSL took 0.0s)
-[08:04:02] fred/CPILFESL: kept_previous 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/CPILFESL took 0.0s)
-[08:04:02] fred/PCEPILFE: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/PCEPILFE took 0.0s)
-[08:04:02] fred/UNRATE: kept_previous 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/UNRATE took 0.0s)
-[08:04:02] fred/PAYEMS: kept_previous 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/PAYEMS took 0.0s)
-[08:04:02] fred/SP500: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/SP500 took 0.0s)
-[08:04:02] fred/NASDAQ100: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/NASDAQ100 took 0.0s)
-[08:04:02] fred/GDPNOW: failed 
-[08:04:02]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[08:04:02]    (fred/GDPNOW took 0.0s)
-[08:04:03] treasury daily_treasury_yield_curve 1999: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/1999/all?type=daily_treasury_yield_curve&field_tdr_date_value=1999&page&_format=csv
-[08:04:05] treasury daily_treasury_yield_curve 2000: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2000/all?type=daily_treasury_yield_curve&field_tdr_date_value=2000&page&_format=csv
-[08:04:08] treasury daily_treasury_yield_curve 2001: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2001/all?type=daily_treasury_yield_curve&field_tdr_date_value=2001&page&_format=csv
-[08:04:10] treasury daily_treasury_yield_curve 2002: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2002/all?type=daily_treasury_yield_curve&field_tdr_date_value=2002&page&_format=csv
-[08:04:12] treasury daily_treasury_yield_curve 2003: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2003/all?type=daily_treasury_yield_curve&field_tdr_date_value=2003&page&_format=csv
-[08:04:14] treasury daily_treasury_yield_curve 2004: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2004/all?type=daily_treasury_yield_curve&field_tdr_date_value=2004&page&_format=csv
-[08:04:16] treasury daily_treasury_yield_curve 2005: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2005/all?type=daily_treasury_yield_curve&field_tdr_date_value=2005&page&_format=csv
-[08:04:18] treasury daily_treasury_yield_curve 2006: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2006/all?type=daily_treasury_yield_curve&field_tdr_date_value=2006&page&_format=csv
-[08:04:20] treasury daily_treasury_yield_curve 2007: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2007/all?type=daily_treasury_yield_curve&field_tdr_date_value=2007&page&_format=csv
-[08:04:22] treasury daily_treasury_yield_curve 2008: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2008/all?type=daily_treasury_yield_curve&field_tdr_date_value=2008&page&_format=csv
-[08:04:25] treasury daily_treasury_yield_curve 2009: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2009/all?type=daily_treasury_yield_curve&field_tdr_date_value=2009&page&_format=csv
-[08:04:27] treasury daily_treasury_yield_curve 2010: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2010/all?type=daily_treasury_yield_curve&field_tdr_date_value=2010&page&_format=csv
-[08:04:29] treasury daily_treasury_yield_curve 2011: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2011/all?type=daily_treasury_yield_curve&field_tdr_date_value=2011&page&_format=csv
-[08:04:31] treasury daily_treasury_yield_curve 2012: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2012/all?type=daily_treasury_yield_curve&field_tdr_date_value=2012&page&_format=csv
-[08:04:33] treasury daily_treasury_yield_curve 2013: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2013/all?type=daily_treasury_yield_curve&field_tdr_date_value=2013&page&_format=csv
-[08:04:35] treasury daily_treasury_yield_curve 2014: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2014/all?type=daily_treasury_yield_curve&field_tdr_date_value=2014&page&_format=csv
-[08:04:37] treasury daily_treasury_yield_curve 2015: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2015/all?type=daily_treasury_yield_curve&field_tdr_date_value=2015&page&_format=csv
-[08:04:40] treasury daily_treasury_yield_curve 2016: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2016/all?type=daily_treasury_yield_curve&field_tdr_date_value=2016&page&_format=csv
-[08:04:42] treasury daily_treasury_yield_curve 2017: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2017/all?type=daily_treasury_yield_curve&field_tdr_date_value=2017&page&_format=csv
-[08:04:44] treasury daily_treasury_yield_curve 2018: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_yield_curve&field_tdr_date_value=2018&page&_format=csv
-[08:04:46] treasury daily_treasury_yield_curve 2019: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_yield_curve&field_tdr_date_value=2019&page&_format=csv
-[08:04:48] treasury daily_treasury_yield_curve 2020: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_yield_curve&field_tdr_date_value=2020&page&_format=csv
-[08:04:50] treasury daily_treasury_yield_curve 2021: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
-[08:04:52] treasury daily_treasury_yield_curve 2022: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
-[08:04:54] treasury daily_treasury_yield_curve 2023: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
-[08:04:57] treasury daily_treasury_yield_curve 2024: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_yield_curve&field_tdr_date_value=2024&page&_format=csv
-[08:04:59] treasury daily_treasury_yield_curve 2025: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv
-[08:05:01] treasury daily_treasury_yield_curve 2026: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
-[08:05:01] treasury yield curve fallback failed: RuntimeError: no Treasury CSV downloaded
-[08:05:03] treasury daily_treasury_real_yield_curve 2003: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2003/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2003&page&_format=csv
-[08:05:05] treasury daily_treasury_real_yield_curve 2004: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2004/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2004&page&_format=csv
-[08:05:07] treasury daily_treasury_real_yield_curve 2005: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2005/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2005&page&_format=csv
-[08:05:09] treasury daily_treasury_real_yield_curve 2006: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2006/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2006&page&_format=csv
-[08:05:11] treasury daily_treasury_real_yield_curve 2007: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2007/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2007&page&_format=csv
-[08:05:14] treasury daily_treasury_real_yield_curve 2008: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2008/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2008&page&_format=csv
-[08:05:16] treasury daily_treasury_real_yield_curve 2009: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2009/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2009&page&_format=csv
-[08:05:18] treasury daily_treasury_real_yield_curve 2010: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2010/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2010&page&_format=csv
-[08:05:20] treasury daily_treasury_real_yield_curve 2011: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2011/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2011&page&_format=csv
-[08:05:22] treasury daily_treasury_real_yield_curve 2012: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2012/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2012&page&_format=csv
-[08:05:24] treasury daily_treasury_real_yield_curve 2013: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2013/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2013&page&_format=csv
-[08:05:26] treasury daily_treasury_real_yield_curve 2014: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2014/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2014&page&_format=csv
-[08:05:28] treasury daily_treasury_real_yield_curve 2015: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2015/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2015&page&_format=csv
-[08:05:31] treasury daily_treasury_real_yield_curve 2016: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2016/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2016&page&_format=csv
-[08:05:33] treasury daily_treasury_real_yield_curve 2017: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2017/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2017&page&_format=csv
-[08:05:35] treasury daily_treasury_real_yield_curve 2018: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2018&page&_format=csv
-[08:05:37] treasury daily_treasury_real_yield_curve 2019: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2019&page&_format=csv
-[08:05:39] treasury daily_treasury_real_yield_curve 2020: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2020&page&_format=csv
-[08:05:41] treasury daily_treasury_real_yield_curve 2021: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2021&page&_format=csv
-[08:05:43] treasury daily_treasury_real_yield_curve 2022: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2022&page&_format=csv
-[08:05:45] treasury daily_treasury_real_yield_curve 2023: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2023&page&_format=csv
-[08:05:48] treasury daily_treasury_real_yield_curve 2024: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2024&page&_format=csv
-[08:05:50] treasury daily_treasury_real_yield_curve 2025: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2025&page&_format=csv
-[08:05:52] treasury daily_treasury_real_yield_curve 2026: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
-[08:05:52] treasury real yield fallback failed: RuntimeError: no Treasury CSV downloaded
-[08:05:54] fred/DGS10: ok source=Yahoo ^TNX (10y yield) rows=6992 last_date=2026-12-01
-[08:05:54] fred/DCOILWTICO: ok source=Yahoo CL=F (WTI front month) rows=1278 last_date=2026-12-01
-[08:05:54] fred/DGS3MO: ok source=Yahoo ^IRX (13-week bill) rows=6989 last_date=2026-12-01
-[08:05:54] fred/DTWEXBGS: ok source=Yahoo DXY (dollar index; proxy for the broad index) rows=1278 last_date=2026-12-01
-[08:05:54] fred/DTB3: ok source=Yahoo ^IRX (13-week bill) rows=6989 last_date=2026-12-01
-[08:05:54] fred/VIXCLS: ok source=Yahoo ^VIX rows=1279 last_date=2026-12-01
-[08:05:54] fred/DFF: ok source=Yahoo ZQ=F (30-day fed funds futures, 100 − price) rows=1279 last_date=2026-12-01
-[08:05:54] fred/NFCI: ok source=Chicago Fed NFCI csv rows=2886 last_date=2026-04-24
-[08:05:54] fred/CPIAUCSL: ok source=BLS public API CUSR0000SA0 rows=33 last_date=2026-10-01
-[08:05:55] fred/CPILFESL: ok source=BLS public API CUSR0000SA0L1E rows=33 last_date=2026-10-01
-[08:05:56] fred/UNRATE: ok source=BLS public API LNS14000000 rows=33 last_date=2026-10-01
-[08:05:56] fred/PAYEMS: ok source=BLS public API CES0000000001 rows=34 last_date=2026-10-01
-[08:05:57]    (fred/fallbacks took 115.5s)
-[08:05:57] cboe/VIX: ok rows=9328 last_date=2026-12-01
-[08:05:57]    (cboe/VIX took 0.3s)
-[08:05:57] cboe/VIX3M: ok rows=4327 last_date=2026-12-01
-[08:05:57]    (cboe/VIX3M took 0.1s)
-[08:05:57] cboe/VIX9D: ok rows=4001 last_date=2026-12-01
-[08:05:57]    (cboe/VIX9D took 0.1s)
-[08:05:58] cboe/VXN: ok rows=4333 last_date=2026-12-01
-[08:05:58]    (cboe/VXN took 0.2s)
-[08:05:58] cboe/SKEW: ok rows=9281 last_date=2026-12-01
-[08:05:58]    (cboe/SKEW took 0.1s)
-[08:06:03] misc/qqq_holdings: failed 
-[08:06:03]    error: RuntimeError: HTTP 406 for https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ
-[08:06:03]    (misc/qqq_holdings took 4.7s)
-[08:06:36] breadth/spx: ok symbols=503 with_data=503 rows=523 last_date=2026-12-01
-[08:06:36]    (breadth/spx took 33.2s)
-[08:06:45] breadth/ndx: ok symbols=101 with_data=101 rows=523 last_date=2026-12-01
-[08:06:45]    (breadth/ndx took 9.2s)
-[08:06:45] misc/aaa_gas: ok rows=33 regular=3.4889
-[08:06:45]    (misc/aaa_gas took 0.1s)
-[08:06:46] misc/gdpnow: failed 
-[08:06:46]    error: RuntimeError: estimate not found; html near 'estimate': ontent="GDPNow forecasting model provides a &quot;nowcast&quot; of the official estimate prior to its release by estimating GDP growth using a methodology similar to the one used by the US Bureau of Economic Analysis." /> <meta name="t || onten
-[08:06:46]    (misc/gdpnow took 0.7s)
-[08:06:46] misc/cleveland_nowcast: ok rows=20 tables=3
-[08:06:46]    (misc/cleveland_nowcast took 0.3s)
-[08:06:48] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/
-[08:06:50] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/
-[08:06:57] misc/ism: failed 
-[08:06:57]    error: RuntimeError: no PMI number parsed; text near first 'PMI':  grecaptcha.ready(function() { grecaptcha.execute('6Lf3-A0aAAAAAP72ObXbJOz6cPF-VD6GwP6Zw-oP', {action: 'captcha_resp'}).then(function(token) { document.getElementById('rtoken').value = token; document.captcha_form.submit(); }); }); 
-[08:06:57]    (misc/ism took 10.8s)
-[08:06:59] misc/cboe_putcall: ok rows=33 equity_pc=0.56
-[08:06:59]    (misc/cboe_putcall took 1.7s)
-[08:07:03] misc/sp500_pe: kept_previous 
-[08:07:03]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
-[08:07:03]    (misc/sp500_pe took 4.7s)
-[08:07:08] misc/shiller_cape: kept_previous 
-[08:07:08]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
-[08:07:08]    (misc/shiller_cape took 4.6s)
-[08:07:13] misc/calendar: ok fomc=56 cpi=14 nfp=14
-[08:07:13]    error: cpi: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm; nfp: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/empsit.htm
-[08:07:13]    (misc/calendar took 5.4s)
-[08:07:13] done: 63/90 sources ok
+[12:40:43] fetch start; 40 tickers, 34 FRED series
+[12:40:49]    (prices/bulk took 5.6s)
+[12:40:49] yfinance bulk: 40/40 tickers
+[12:40:49] prices/QQQ: ok source=yfinance rows=6977 last_date=2026-12-02
+[12:40:49]    (prices/QQQ took 0.1s)
+[12:40:49] prices/IVV: ok source=yfinance rows=6674 last_date=2026-12-02
+[12:40:49]    (prices/IVV took 0.1s)
+[12:40:49] prices/TQQQ: ok source=yfinance rows=4228 last_date=2026-12-02
+[12:40:49]    (prices/TQQQ took 0.0s)
+[12:40:49] prices/SPY: ok source=yfinance rows=8519 last_date=2026-12-02
+[12:40:49]    (prices/SPY took 0.1s)
+[12:40:49] prices/XLK: ok source=yfinance rows=7149 last_date=2026-12-02
+[12:40:49]    (prices/XLK took 0.1s)
+[12:40:49] prices/XLY: ok source=yfinance rows=7029 last_date=2026-12-02
+[12:40:49]    (prices/XLY took 0.1s)
+[12:40:49] prices/XLC: ok source=yfinance rows=2126 last_date=2026-12-02
+[12:40:49]    (prices/XLC took 0.0s)
+[12:40:49] prices/XLF: ok source=yfinance rows=7149 last_date=2026-12-02
+[12:40:49]    (prices/XLF took 0.1s)
+[12:40:49] prices/XLV: ok source=yfinance rows=7029 last_date=2026-12-02
+[12:40:49]    (prices/XLV took 0.1s)
+[12:40:49] prices/XLI: ok source=yfinance rows=7149 last_date=2026-12-02
+[12:40:49]    (prices/XLI took 0.1s)
+[12:40:49] prices/XLE: ok source=yfinance rows=7029 last_date=2026-12-02
+[12:40:49]    (prices/XLE took 0.1s)
+[12:40:49] prices/XLP: ok source=yfinance rows=7029 last_date=2026-12-02
+[12:40:49]    (prices/XLP took 0.1s)
+[12:40:49] prices/XLU: ok source=yfinance rows=7029 last_date=2026-12-02
+[12:40:49]    (prices/XLU took 0.1s)
+[12:40:49] prices/XLRE: ok source=yfinance rows=2804 last_date=2026-12-02
+[12:40:49]    (prices/XLRE took 0.0s)
+[12:40:50] prices/XLB: ok source=yfinance rows=7029 last_date=2026-12-02
+[12:40:50]    (prices/XLB took 0.1s)
+[12:40:50] prices/RSP: ok source=yfinance rows=5936 last_date=2026-12-02
+[12:40:50]    (prices/RSP took 0.1s)
+[12:40:50] prices/QQQE: ok source=yfinance rows=3697 last_date=2026-12-02
+[12:40:50]    (prices/QQQE took 0.0s)
+[12:40:50] prices/SPHB: ok source=yfinance rows=3984 last_date=2026-12-02
+[12:40:50]    (prices/SPHB took 0.0s)
+[12:40:50] prices/SPLV: ok source=yfinance rows=3985 last_date=2026-12-02
+[12:40:50]    (prices/SPLV took 0.0s)
+[12:40:50] prices/SMH: ok source=yfinance rows=6664 last_date=2026-12-02
+[12:40:50]    (prices/SMH took 0.1s)
+[12:40:50] prices/IWM: ok source=yfinance rows=6669 last_date=2026-12-02
+[12:40:50]    (prices/IWM took 0.1s)
+[12:40:50] prices/HYG: ok source=yfinance rows=4944 last_date=2026-12-02
+[12:40:50]    (prices/HYG took 0.0s)
+[12:40:50] prices/IEF: ok source=yfinance rows=6126 last_date=2026-12-02
+[12:40:50]    (prices/IEF took 0.1s)
+[12:40:50] prices/UUP: ok source=yfinance rows=4972 last_date=2026-12-02
+[12:40:50]    (prices/UUP took 0.0s)
+[12:40:50] prices/TLT: ok source=yfinance rows=6126 last_date=2026-12-02
+[12:40:50]    (prices/TLT took 0.1s)
+[12:40:50] prices/GLD: ok source=yfinance rows=5544 last_date=2026-12-02
+[12:40:50]    (prices/GLD took 0.1s)
+[12:40:50] prices/QLD: ok source=yfinance rows=5145 last_date=2026-12-02
+[12:40:50]    (prices/QLD took 0.0s)
+[12:40:50] prices/SSO: ok source=yfinance rows=5145 last_date=2026-12-02
+[12:40:50]    (prices/SSO took 0.0s)
+[12:40:50] prices/UPRO: ok source=yfinance rows=4387 last_date=2026-12-02
+[12:40:50]    (prices/UPRO took 0.0s)
+[12:40:50] prices/BIL: ok source=yfinance rows=4995 last_date=2026-12-02
+[12:40:50]    (prices/BIL took 0.0s)
+[12:40:50] prices/GC=F: ok source=yfinance rows=6590 last_date=2026-12-02
+[12:40:50]    (prices/GC=F took 0.1s)
+[12:40:50] prices/DIA: ok source=yfinance rows=7263 last_date=2026-12-02
+[12:40:50]    (prices/DIA took 0.1s)
+[12:40:50] prices/^VIX: ok source=yfinance rows=9301 last_date=2026-12-02
+[12:40:50]    (prices/^VIX took 0.1s)
+[12:40:51] prices/^VXN: ok source=yfinance rows=6504 last_date=2026-12-02
+[12:40:51]    (prices/^VXN took 0.1s)
+[12:40:51] prices/^NDX: ok source=yfinance rows=10451 last_date=2026-12-02
+[12:40:51]    (prices/^NDX took 0.1s)
+[12:40:51] prices/^GSPC: ok source=yfinance rows=24848 last_date=2026-12-02
+[12:40:51]    (prices/^GSPC took 0.2s)
+[12:40:51] prices/^MOVE: ok source=yfinance rows=5948 last_date=2026-12-02
+[12:40:51]    (prices/^MOVE took 0.1s)
+[12:40:51] prices/^IRX: ok source=yfinance rows=16715 last_date=2026-12-02
+[12:40:51]    (prices/^IRX took 0.1s)
+[12:40:51] prices/^TNX: ok source=yfinance rows=16218 last_date=2026-12-02
+[12:40:51]    (prices/^TNX took 0.1s)
+[12:40:51] prices/^DJI: ok source=yfinance rows=8792 last_date=2026-12-02
+[12:40:51]    (prices/^DJI took 0.1s)
+[12:40:51] FRED via fredgraph.csv (no FRED_API_KEY secret set)
+[12:41:08] fred/DGS10: kept_previous 
+[12:41:08]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
+[12:41:08]    (fred/DGS10 took 16.6s)
+[12:41:24] fred/DGS2: kept_previous 
+[12:41:24]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
+[12:41:24]    (fred/DGS2 took 16.5s)
+[12:41:41] fred/DGS1: kept_previous 
+[12:41:41]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
+[12:41:41]    (fred/DGS1 took 16.5s)
+[12:41:41] fred/DGS6MO: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DGS6MO took 0.0s)
+[12:41:41] fred/DGS3MO: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DGS3MO took 0.0s)
+[12:41:41] fred/DTB3: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DTB3 took 0.0s)
+[12:41:41] fred/DFII10: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DFII10 took 0.0s)
+[12:41:41] fred/T10Y2Y: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/T10Y2Y took 0.0s)
+[12:41:41] fred/T10Y3M: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/T10Y3M took 0.0s)
+[12:41:41] fred/T10YIE: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/T10YIE took 0.0s)
+[12:41:41] fred/T5YIFR: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/T5YIFR took 0.0s)
+[12:41:41] fred/BAMLH0A0HYM2: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/BAMLH0A0HYM2 took 0.0s)
+[12:41:41] fred/BAMLC0A0CM: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/BAMLC0A0CM took 0.0s)
+[12:41:41] fred/VIXCLS: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/VIXCLS took 0.0s)
+[12:41:41] fred/DTWEXBGS: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DTWEXBGS took 0.0s)
+[12:41:41] fred/DCOILWTICO: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DCOILWTICO took 0.0s)
+[12:41:41] fred/DFF: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/DFF took 0.0s)
+[12:41:41] fred/WALCL: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/WALCL took 0.0s)
+[12:41:41] fred/WTREGEN: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/WTREGEN took 0.0s)
+[12:41:41] fred/RRPONTSYD: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/RRPONTSYD took 0.0s)
+[12:41:41] fred/NFCI: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/NFCI took 0.0s)
+[12:41:41] fred/ICSA: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/ICSA took 0.0s)
+[12:41:41] fred/CCSA: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/CCSA took 0.0s)
+[12:41:41] fred/UMCSENT: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/UMCSENT took 0.0s)
+[12:41:41] fred/MICH: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/MICH took 0.0s)
+[12:41:41] fred/GASREGW: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/GASREGW took 0.0s)
+[12:41:41] fred/CPIAUCSL: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/CPIAUCSL took 0.0s)
+[12:41:41] fred/CPILFESL: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/CPILFESL took 0.0s)
+[12:41:41] fred/PCEPILFE: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/PCEPILFE took 0.0s)
+[12:41:41] fred/UNRATE: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/UNRATE took 0.0s)
+[12:41:41] fred/PAYEMS: kept_previous 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/PAYEMS took 0.0s)
+[12:41:41] fred/SP500: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/SP500 took 0.0s)
+[12:41:41] fred/NASDAQ100: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/NASDAQ100 took 0.0s)
+[12:41:41] fred/GDPNOW: failed 
+[12:41:41]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[12:41:41]    (fred/GDPNOW took 0.0s)
+[12:41:43] treasury daily_treasury_yield_curve 1999: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/1999/all?type=daily_treasury_yield_curve&field_tdr_date_value=1999&page&_format=csv
+[12:41:45] treasury daily_treasury_yield_curve 2000: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2000/all?type=daily_treasury_yield_curve&field_tdr_date_value=2000&page&_format=csv
+[12:41:47] treasury daily_treasury_yield_curve 2001: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2001/all?type=daily_treasury_yield_curve&field_tdr_date_value=2001&page&_format=csv
+[12:41:49] treasury daily_treasury_yield_curve 2002: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2002/all?type=daily_treasury_yield_curve&field_tdr_date_value=2002&page&_format=csv
+[12:41:51] treasury daily_treasury_yield_curve 2003: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2003/all?type=daily_treasury_yield_curve&field_tdr_date_value=2003&page&_format=csv
+[12:41:53] treasury daily_treasury_yield_curve 2004: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2004/all?type=daily_treasury_yield_curve&field_tdr_date_value=2004&page&_format=csv
+[12:41:55] treasury daily_treasury_yield_curve 2005: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2005/all?type=daily_treasury_yield_curve&field_tdr_date_value=2005&page&_format=csv
+[12:41:57] treasury daily_treasury_yield_curve 2006: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2006/all?type=daily_treasury_yield_curve&field_tdr_date_value=2006&page&_format=csv
+[12:41:59] treasury daily_treasury_yield_curve 2007: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2007/all?type=daily_treasury_yield_curve&field_tdr_date_value=2007&page&_format=csv
+[12:42:01] treasury daily_treasury_yield_curve 2008: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2008/all?type=daily_treasury_yield_curve&field_tdr_date_value=2008&page&_format=csv
+[12:42:03] treasury daily_treasury_yield_curve 2009: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2009/all?type=daily_treasury_yield_curve&field_tdr_date_value=2009&page&_format=csv
+[12:42:05] treasury daily_treasury_yield_curve 2010: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2010/all?type=daily_treasury_yield_curve&field_tdr_date_value=2010&page&_format=csv
+[12:42:07] treasury daily_treasury_yield_curve 2011: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2011/all?type=daily_treasury_yield_curve&field_tdr_date_value=2011&page&_format=csv
+[12:42:09] treasury daily_treasury_yield_curve 2012: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2012/all?type=daily_treasury_yield_curve&field_tdr_date_value=2012&page&_format=csv
+[12:42:11] treasury daily_treasury_yield_curve 2013: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2013/all?type=daily_treasury_yield_curve&field_tdr_date_value=2013&page&_format=csv
+[12:42:13] treasury daily_treasury_yield_curve 2014: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2014/all?type=daily_treasury_yield_curve&field_tdr_date_value=2014&page&_format=csv
+[12:42:15] treasury daily_treasury_yield_curve 2015: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2015/all?type=daily_treasury_yield_curve&field_tdr_date_value=2015&page&_format=csv
+[12:42:17] treasury daily_treasury_yield_curve 2016: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2016/all?type=daily_treasury_yield_curve&field_tdr_date_value=2016&page&_format=csv
+[12:42:19] treasury daily_treasury_yield_curve 2017: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2017/all?type=daily_treasury_yield_curve&field_tdr_date_value=2017&page&_format=csv
+[12:42:21] treasury daily_treasury_yield_curve 2018: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_yield_curve&field_tdr_date_value=2018&page&_format=csv
+[12:42:23] treasury daily_treasury_yield_curve 2019: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_yield_curve&field_tdr_date_value=2019&page&_format=csv
+[12:42:25] treasury daily_treasury_yield_curve 2020: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_yield_curve&field_tdr_date_value=2020&page&_format=csv
+[12:42:28] treasury daily_treasury_yield_curve 2021: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
+[12:42:30] treasury daily_treasury_yield_curve 2022: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
+[12:42:32] treasury daily_treasury_yield_curve 2023: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
+[12:42:34] treasury daily_treasury_yield_curve 2024: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_yield_curve&field_tdr_date_value=2024&page&_format=csv
+[12:42:36] treasury daily_treasury_yield_curve 2025: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv
+[12:42:38] treasury daily_treasury_yield_curve 2026: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+[12:42:38] treasury yield curve fallback failed: RuntimeError: no Treasury CSV downloaded
+[12:42:40] treasury daily_treasury_real_yield_curve 2003: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2003/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2003&page&_format=csv
+[12:42:42] treasury daily_treasury_real_yield_curve 2004: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2004/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2004&page&_format=csv
+[12:42:44] treasury daily_treasury_real_yield_curve 2005: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2005/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2005&page&_format=csv
+[12:42:46] treasury daily_treasury_real_yield_curve 2006: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2006/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2006&page&_format=csv
+[12:42:48] treasury daily_treasury_real_yield_curve 2007: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2007/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2007&page&_format=csv
+[12:42:50] treasury daily_treasury_real_yield_curve 2008: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2008/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2008&page&_format=csv
+[12:42:52] treasury daily_treasury_real_yield_curve 2009: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2009/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2009&page&_format=csv
+[12:42:54] treasury daily_treasury_real_yield_curve 2010: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2010/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2010&page&_format=csv
+[12:42:56] treasury daily_treasury_real_yield_curve 2011: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2011/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2011&page&_format=csv
+[12:42:58] treasury daily_treasury_real_yield_curve 2012: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2012/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2012&page&_format=csv
+[12:43:00] treasury daily_treasury_real_yield_curve 2013: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2013/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2013&page&_format=csv
+[12:43:02] treasury daily_treasury_real_yield_curve 2014: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2014/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2014&page&_format=csv
+[12:43:04] treasury daily_treasury_real_yield_curve 2015: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2015/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2015&page&_format=csv
+[12:43:07] treasury daily_treasury_real_yield_curve 2016: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2016/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2016&page&_format=csv
+[12:43:09] treasury daily_treasury_real_yield_curve 2017: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2017/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2017&page&_format=csv
+[12:43:11] treasury daily_treasury_real_yield_curve 2018: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2018&page&_format=csv
+[12:43:13] treasury daily_treasury_real_yield_curve 2019: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2019&page&_format=csv
+[12:43:15] treasury daily_treasury_real_yield_curve 2020: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2020&page&_format=csv
+[12:43:17] treasury daily_treasury_real_yield_curve 2021: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2021&page&_format=csv
+[12:43:19] treasury daily_treasury_real_yield_curve 2022: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2022&page&_format=csv
+[12:43:21] treasury daily_treasury_real_yield_curve 2023: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2023&page&_format=csv
+[12:43:23] treasury daily_treasury_real_yield_curve 2024: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2024&page&_format=csv
+[12:43:25] treasury daily_treasury_real_yield_curve 2025: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2025&page&_format=csv
+[12:43:27] treasury daily_treasury_real_yield_curve 2026: RuntimeError: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
+[12:43:28] treasury real yield fallback failed: RuntimeError: no Treasury CSV downloaded
+[12:43:29] fred/DTB3: ok source=Yahoo ^IRX (13-week bill) rows=6990 last_date=2026-12-02
+[12:43:29] fred/VIXCLS: ok source=Yahoo ^VIX rows=1280 last_date=2026-12-02
+[12:43:29] fred/DGS10: ok source=Yahoo ^TNX (10y yield) rows=6993 last_date=2026-12-02
+[12:43:29] fred/DTWEXBGS: ok source=Yahoo DXY (dollar index; proxy for the broad index) rows=1279 last_date=2026-12-02
+[12:43:29] fred/DFF: ok source=Yahoo ZQ=F (30-day fed funds futures, 100 − price) rows=1280 last_date=2026-12-02
+[12:43:29] fred/DGS3MO: ok source=Yahoo ^IRX (13-week bill) rows=6990 last_date=2026-12-02
+[12:43:29] fred/DCOILWTICO: ok source=Yahoo CL=F (WTI front month) rows=1279 last_date=2026-12-02
+[12:43:30] fred/NFCI: ok source=Chicago Fed NFCI csv rows=2886 last_date=2026-04-24
+[12:43:30] fred/CPIAUCSL: ok source=BLS public API CUSR0000SA0 rows=33 last_date=2026-10-01
+[12:43:30] fred/CPILFESL: ok source=BLS public API CUSR0000SA0L1E rows=33 last_date=2026-10-01
+[12:43:31] fred/UNRATE: ok source=BLS public API LNS14000000 rows=33 last_date=2026-10-01
+[12:43:32] fred/PAYEMS: ok source=BLS public API CES0000000001 rows=34 last_date=2026-10-01
+[12:43:32]    (fred/fallbacks took 111.1s)
+[12:43:32] cboe/VIX: ok rows=9329 last_date=2026-12-02
+[12:43:32]    (cboe/VIX took 0.2s)
+[12:43:32] cboe/VIX3M: ok rows=4328 last_date=2026-12-02
+[12:43:32]    (cboe/VIX3M took 0.1s)
+[12:43:32] cboe/VIX9D: ok rows=4002 last_date=2026-12-02
+[12:43:32]    (cboe/VIX9D took 0.1s)
+[12:43:33] cboe/VXN: ok rows=4334 last_date=2026-12-02
+[12:43:33]    (cboe/VXN took 0.1s)
+[12:43:33] cboe/SKEW: ok rows=9282 last_date=2026-12-02
+[12:43:33]    (cboe/SKEW took 0.1s)
+[12:43:37] misc/qqq_holdings: failed 
+[12:43:37]    error: RuntimeError: HTTP 406 for https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ
+[12:43:37]    (misc/qqq_holdings took 4.6s)
+[12:44:10] breadth/spx: ok symbols=503 with_data=503 rows=524 last_date=2026-12-02
+[12:44:10]    (breadth/spx took 32.6s)
+[12:44:19] breadth/ndx: ok symbols=101 with_data=101 rows=524 last_date=2026-12-02
+[12:44:19]    (breadth/ndx took 8.8s)
+[12:44:19] misc/aaa_gas: ok rows=34 regular=3.5028
+[12:44:19]    (misc/aaa_gas took 0.1s)
+[12:44:20] misc/gdpnow: failed 
+[12:44:20]    error: RuntimeError: estimate not found; html near 'estimate': ontent="GDPNow forecasting model provides a &quot;nowcast&quot; of the official estimate prior to its release by estimating GDP growth using a methodology similar to the one used by the US Bureau of Economic Analysis." /> <meta name="t || onten
+[12:44:20]    (misc/gdpnow took 0.8s)
+[12:44:20] misc/cleveland_nowcast: ok rows=20 tables=3
+[12:44:20]    (misc/cleveland_nowcast took 0.3s)
+[12:44:22] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/
+[12:44:23] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/
+[12:44:31] misc/ism: failed 
+[12:44:31]    error: RuntimeError: no PMI number parsed; text near first 'PMI':  grecaptcha.ready(function() { grecaptcha.execute('6Lf3-A0aAAAAAP72ObXbJOz6cPF-VD6GwP6Zw-oP', {action: 'captcha_resp'}).then(function(token) { document.getElementById('rtoken').value = token; document.captcha_form.submit(); }); }); 
+[12:44:31]    (misc/ism took 11.6s)
+[12:44:35] misc/cboe_putcall: ok rows=34 equity_pc=0.55
+[12:44:35]    (misc/cboe_putcall took 3.5s)
+[12:44:40] misc/sp500_pe: kept_previous 
+[12:44:40]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+[12:44:40]    (misc/sp500_pe took 4.6s)
+[12:44:44] misc/shiller_cape: kept_previous 
+[12:44:44]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+[12:44:44]    (misc/shiller_cape took 4.6s)
+[12:44:49] misc/calendar: ok fomc=56 cpi=14 nfp=14
+[12:44:49]    error: cpi: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm; nfp: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/empsit.htm
+[12:44:49]    (misc/calendar took 5.2s)
+[12:44:49] done: 63/90 sources ok

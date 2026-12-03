@@ -1,572 +1,572 @@
 {
- "run_at": "2026-12-02T08:03:03+00:00",
+ "run_at": "2026-12-03T12:40:43+00:00",
  "sources": {
   "prices/QQQ": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:09+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 6976,
-   "last_date": "2026-12-01"
+   "rows": 6977,
+   "last_date": "2026-12-02"
   },
   "prices/IVV": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:09+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 6673,
-   "last_date": "2026-12-01"
+   "rows": 6674,
+   "last_date": "2026-12-02"
   },
   "prices/TQQQ": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:09+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 4227,
-   "last_date": "2026-12-01"
+   "rows": 4228,
+   "last_date": "2026-12-02"
   },
   "prices/SPY": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:09+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 8518,
-   "last_date": "2026-12-01"
+   "rows": 8519,
+   "last_date": "2026-12-02"
   },
   "prices/XLK": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7148,
-   "last_date": "2026-12-01"
+   "rows": 7149,
+   "last_date": "2026-12-02"
   },
   "prices/XLY": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7028,
-   "last_date": "2026-12-01"
+   "rows": 7029,
+   "last_date": "2026-12-02"
   },
   "prices/XLC": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 2125,
-   "last_date": "2026-12-01"
+   "rows": 2126,
+   "last_date": "2026-12-02"
   },
   "prices/XLF": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7148,
-   "last_date": "2026-12-01"
+   "rows": 7149,
+   "last_date": "2026-12-02"
   },
   "prices/XLV": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7028,
-   "last_date": "2026-12-01"
+   "rows": 7029,
+   "last_date": "2026-12-02"
   },
   "prices/XLI": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7148,
-   "last_date": "2026-12-01"
+   "rows": 7149,
+   "last_date": "2026-12-02"
   },
   "prices/XLE": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7028,
-   "last_date": "2026-12-01"
+   "rows": 7029,
+   "last_date": "2026-12-02"
   },
   "prices/XLP": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7028,
-   "last_date": "2026-12-01"
+   "rows": 7029,
+   "last_date": "2026-12-02"
   },
   "prices/XLU": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 7028,
-   "last_date": "2026-12-01"
+   "rows": 7029,
+   "last_date": "2026-12-02"
   },
   "prices/XLRE": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:49+00:00",
    "source": "yfinance",
-   "rows": 2803,
-   "last_date": "2026-12-01"
+   "rows": 2804,
+   "last_date": "2026-12-02"
   },
   "prices/XLB": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 7028,
-   "last_date": "2026-12-01"
+   "rows": 7029,
+   "last_date": "2026-12-02"
   },
   "prices/RSP": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 5935,
-   "last_date": "2026-12-01"
+   "rows": 5936,
+   "last_date": "2026-12-02"
   },
   "prices/QQQE": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 3696,
-   "last_date": "2026-12-01"
+   "rows": 3697,
+   "last_date": "2026-12-02"
   },
   "prices/SPHB": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 3983,
-   "last_date": "2026-12-01"
+   "rows": 3984,
+   "last_date": "2026-12-02"
   },
   "prices/SPLV": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 3984,
-   "last_date": "2026-12-01"
+   "rows": 3985,
+   "last_date": "2026-12-02"
   },
   "prices/SMH": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 6663,
-   "last_date": "2026-12-01"
+   "rows": 6664,
+   "last_date": "2026-12-02"
   },
   "prices/IWM": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 6668,
-   "last_date": "2026-12-01"
+   "rows": 6669,
+   "last_date": "2026-12-02"
   },
   "prices/HYG": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 4943,
-   "last_date": "2026-12-01"
+   "rows": 4944,
+   "last_date": "2026-12-02"
   },
   "prices/IEF": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:10+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 6125,
-   "last_date": "2026-12-01"
+   "rows": 6126,
+   "last_date": "2026-12-02"
   },
   "prices/UUP": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 4971,
-   "last_date": "2026-12-01"
+   "rows": 4972,
+   "last_date": "2026-12-02"
   },
   "prices/TLT": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 6125,
-   "last_date": "2026-12-01"
+   "rows": 6126,
+   "last_date": "2026-12-02"
   },
   "prices/GLD": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 5543,
-   "last_date": "2026-12-01"
+   "rows": 5544,
+   "last_date": "2026-12-02"
   },
   "prices/QLD": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 5144,
-   "last_date": "2026-12-01"
+   "rows": 5145,
+   "last_date": "2026-12-02"
   },
   "prices/SSO": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 5144,
-   "last_date": "2026-12-01"
+   "rows": 5145,
+   "last_date": "2026-12-02"
   },
   "prices/UPRO": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 4386,
-   "last_date": "2026-12-01"
+   "rows": 4387,
+   "last_date": "2026-12-02"
   },
   "prices/BIL": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 4994,
-   "last_date": "2026-12-01"
+   "rows": 4995,
+   "last_date": "2026-12-02"
   },
   "prices/GC=F": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 6589,
-   "last_date": "2026-12-01"
+   "rows": 6590,
+   "last_date": "2026-12-02"
   },
   "prices/DIA": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 7262,
-   "last_date": "2026-12-01"
+   "rows": 7263,
+   "last_date": "2026-12-02"
   },
   "prices/^VIX": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:50+00:00",
    "source": "yfinance",
-   "rows": 9300,
-   "last_date": "2026-12-01"
+   "rows": 9301,
+   "last_date": "2026-12-02"
   },
   "prices/^VXN": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 6503,
-   "last_date": "2026-12-01"
+   "rows": 6504,
+   "last_date": "2026-12-02"
   },
   "prices/^NDX": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 10450,
-   "last_date": "2026-12-01"
+   "rows": 10451,
+   "last_date": "2026-12-02"
   },
   "prices/^GSPC": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 24847,
-   "last_date": "2026-12-01"
+   "rows": 24848,
+   "last_date": "2026-12-02"
   },
   "prices/^MOVE": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:11+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 5947,
-   "last_date": "2026-12-01"
+   "rows": 5948,
+   "last_date": "2026-12-02"
   },
   "prices/^IRX": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:12+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 16714,
-   "last_date": "2026-12-01"
+   "rows": 16715,
+   "last_date": "2026-12-02"
   },
   "prices/^TNX": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:12+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 16217,
-   "last_date": "2026-12-01"
+   "rows": 16218,
+   "last_date": "2026-12-02"
   },
   "prices/^DJI": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:03:12+00:00",
+   "fetched_at": "2026-12-03T12:40:51+00:00",
    "source": "yfinance",
-   "rows": 8791,
-   "last_date": "2026-12-01"
+   "rows": 8792,
+   "last_date": "2026-12-02"
   },
   "fred/DGS10": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo ^TNX (10y yield)",
-   "rows": 6992,
-   "last_date": "2026-12-01"
+   "rows": 6993,
+   "last_date": "2026-12-02"
   },
   "fred/DGS2": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:03:45+00:00",
+   "fetched_at": "2026-12-03T12:41:24+00:00",
    "error": "fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)"
   },
   "fred/DGS1": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)"
   },
   "fred/DGS6MO": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/DGS3MO": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo ^IRX (13-week bill)",
-   "rows": 6989,
-   "last_date": "2026-12-01"
+   "rows": 6990,
+   "last_date": "2026-12-02"
   },
   "fred/DTB3": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo ^IRX (13-week bill)",
-   "rows": 6989,
-   "last_date": "2026-12-01"
+   "rows": 6990,
+   "last_date": "2026-12-02"
   },
   "fred/DFII10": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/T10Y2Y": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/T10Y3M": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/T10YIE": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/T5YIFR": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/BAMLH0A0HYM2": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/BAMLC0A0CM": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:01+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/VIXCLS": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo ^VIX",
-   "rows": 1279,
-   "last_date": "2026-12-01"
+   "rows": 1280,
+   "last_date": "2026-12-02"
   },
   "fred/DTWEXBGS": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo DXY (dollar index; proxy for the broad index)",
-   "rows": 1278,
-   "last_date": "2026-12-01"
+   "rows": 1279,
+   "last_date": "2026-12-02"
   },
   "fred/DCOILWTICO": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo CL=F (WTI front month)",
-   "rows": 1278,
-   "last_date": "2026-12-01"
+   "rows": 1279,
+   "last_date": "2026-12-02"
   },
   "fred/DFF": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:29+00:00",
    "source": "Yahoo ZQ=F (30-day fed funds futures, 100 \u2212 price)",
-   "rows": 1279,
-   "last_date": "2026-12-01"
+   "rows": 1280,
+   "last_date": "2026-12-02"
   },
   "fred/WALCL": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/WTREGEN": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/RRPONTSYD": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/NFCI": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:30+00:00",
    "source": "Chicago Fed NFCI csv",
    "rows": 2886,
    "last_date": "2026-04-24"
   },
   "fred/ICSA": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/CCSA": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/UMCSENT": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/MICH": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/GASREGW": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/CPIAUCSL": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:54+00:00",
+   "fetched_at": "2026-12-03T12:43:30+00:00",
    "source": "BLS public API CUSR0000SA0",
    "rows": 33,
    "last_date": "2026-10-01"
   },
   "fred/CPILFESL": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:55+00:00",
+   "fetched_at": "2026-12-03T12:43:30+00:00",
    "source": "BLS public API CUSR0000SA0L1E",
    "rows": 33,
    "last_date": "2026-10-01"
   },
   "fred/PCEPILFE": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/UNRATE": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:56+00:00",
+   "fetched_at": "2026-12-03T12:43:31+00:00",
    "source": "BLS public API LNS14000000",
    "rows": 33,
    "last_date": "2026-10-01"
   },
   "fred/PAYEMS": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:56+00:00",
+   "fetched_at": "2026-12-03T12:43:32+00:00",
    "source": "BLS public API CES0000000001",
    "rows": 34,
    "last_date": "2026-10-01"
   },
   "fred/SP500": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/NASDAQ100": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "fred/GDPNOW": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:04:02+00:00",
+   "fetched_at": "2026-12-03T12:41:41+00:00",
    "error": "skipped: FRED unreachable from this runner (3 earlier timeouts)"
   },
   "cboe/VIX": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:57+00:00",
-   "rows": 9328,
-   "last_date": "2026-12-01"
+   "fetched_at": "2026-12-03T12:43:32+00:00",
+   "rows": 9329,
+   "last_date": "2026-12-02"
   },
   "cboe/VIX3M": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:57+00:00",
-   "rows": 4327,
-   "last_date": "2026-12-01"
+   "fetched_at": "2026-12-03T12:43:32+00:00",
+   "rows": 4328,
+   "last_date": "2026-12-02"
   },
   "cboe/VIX9D": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:57+00:00",
-   "rows": 4001,
-   "last_date": "2026-12-01"
+   "fetched_at": "2026-12-03T12:43:32+00:00",
+   "rows": 4002,
+   "last_date": "2026-12-02"
   },
   "cboe/VXN": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:58+00:00",
-   "rows": 4333,
-   "last_date": "2026-12-01"
+   "fetched_at": "2026-12-03T12:43:33+00:00",
+   "rows": 4334,
+   "last_date": "2026-12-02"
   },
   "cboe/SKEW": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:05:58+00:00",
-   "rows": 9281,
-   "last_date": "2026-12-01"
+   "fetched_at": "2026-12-03T12:43:33+00:00",
+   "rows": 9282,
+   "last_date": "2026-12-02"
   },
   "misc/qqq_holdings": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:06:03+00:00",
+   "fetched_at": "2026-12-03T12:43:37+00:00",
    "error": "RuntimeError: HTTP 406 for https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ"
   },
   "breadth/spx": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:06:36+00:00",
+   "fetched_at": "2026-12-03T12:44:10+00:00",
    "symbols": 503,
    "with_data": 503,
-   "rows": 523,
-   "last_date": "2026-12-01"
+   "rows": 524,
+   "last_date": "2026-12-02"
   },
   "breadth/ndx": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:06:45+00:00",
+   "fetched_at": "2026-12-03T12:44:19+00:00",
    "symbols": 101,
    "with_data": 101,
-   "rows": 523,
-   "last_date": "2026-12-01"
+   "rows": 524,
+   "last_date": "2026-12-02"
   },
   "misc/aaa_gas": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:06:45+00:00",
-   "rows": 33,
-   "regular": 3.4889
+   "fetched_at": "2026-12-03T12:44:19+00:00",
+   "rows": 34,
+   "regular": 3.5028
   },
   "misc/gdpnow": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:06:46+00:00",
+   "fetched_at": "2026-12-03T12:44:20+00:00",
    "error": "RuntimeError: estimate not found; html near 'estimate': ontent=\"GDPNow forecasting model provides a &quot;nowcast&quot; of the official estimate prior to its release by estimating GDP growth using a methodology similar to the one used by the US Bureau of Economic Analysis.\" /> <meta name=\"t || ontent=\"GDPNow forecasting model provides a &quot;nowcast&quot; of the official estimate prior to its release by estimating GDP growth using a methodology simila"
   },
   "misc/cleveland_nowcast": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:06:46+00:00",
+   "fetched_at": "2026-12-03T12:44:20+00:00",
    "rows": 20,
    "tables": 3
   },
   "misc/ism": {
    "status": "failed",
-   "fetched_at": "2026-12-02T08:06:57+00:00",
+   "fetched_at": "2026-12-03T12:44:31+00:00",
    "error": "RuntimeError: no PMI number parsed; text near first 'PMI':  grecaptcha.ready(function() { grecaptcha.execute('6Lf3-A0aAAAAAP72ObXbJOz6cPF-VD6GwP6Zw-oP', {action: 'captcha_resp'}).then(function(token) { document.getElementById('rtoken').value = token; document.captcha_form.submit(); }); }); "
   },
   "misc/cboe_putcall": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:06:59+00:00",
-   "rows": 33,
-   "equity_pc": 0.56
+   "fetched_at": "2026-12-03T12:44:35+00:00",
+   "rows": 34,
+   "equity_pc": 0.55
   },
   "misc/sp500_pe": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:07:03+00:00",
+   "fetched_at": "2026-12-03T12:44:40+00:00",
    "error": "ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio/table/by-month (Caused by NewConnectionError(\"HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
   },
   "misc/shiller_cape": {
    "status": "kept_previous",
-   "fetched_at": "2026-12-02T08:07:08+00:00",
+   "fetched_at": "2026-12-03T12:44:44+00:00",
    "error": "ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError(\"HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
   },
   "misc/calendar": {
    "status": "ok",
-   "fetched_at": "2026-12-02T08:07:13+00:00",
+   "fetched_at": "2026-12-03T12:44:49+00:00",
    "fomc": 56,
    "cpi": 14,
    "nfp": 14,
