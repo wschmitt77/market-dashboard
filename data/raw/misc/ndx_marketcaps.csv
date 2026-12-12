@@ -1,102 +1,102 @@
 date,ticker,name,market_cap
-2026-12-11,AAPL,Apple Inc. Common Stock,4961141612980.0
-2026-12-11,GOOGL,Alphabet Inc. Class A Common Stock,3342738600000.0
-2026-12-11,GOOG,Alphabet Inc. Class C Capital Stock,3298971960000.0
-2026-12-11,MSFT,Microsoft Corporation Common Stock,3277031131907.0
-2026-12-11,NVDA,NVIDIA Corporation Common Stock,3024791000000.0
-2026-12-11,AMZN,"Amazon.com, Inc. Common Stock",2702203262669.0
-2026-12-11,SPCX,Space Exploration Technologies Corp. Class A Common Stock,1890076636382.0
-2026-12-11,META,"Meta Platforms, Inc. Class A Common Stock",1659946382461.0
-2026-12-11,AVGO,Broadcom Inc. Common Stock,1538254487698.0
-2026-12-11,TSLA,"Tesla, Inc. Common Stock",1374769213619.0
-2026-12-11,WMT,Walmart Inc. Common Stock,986878903388.0
-2026-12-11,MU,"Micron Technology, Inc. Common Stock",803062373774.0
-2026-12-11,AMD,"Advanced Micro Devices, Inc. Common Stock",674154352513.0
-2026-12-11,ASML,ASML Holding N.V. New York Registry Shares,480669786728.0
-2026-12-11,COST,Costco Wholesale Corporation Common Stock,472907641253.0
-2026-12-11,CSCO,"Cisco Systems, Inc. Common Stock (DE)",457678809681.0
-2026-12-11,PLTR,Palantir Technologies Inc. Class A Common Stock,435444383501.0
-2026-12-11,PANW,"Palo Alto Networks, Inc. Common Stock",360377950000.0
-2026-12-11,INTC,Intel Corporation Common Stock,283130050000.0
-2026-12-11,AMGN,Amgen Inc. Common Stock,255137131603.0
-2026-12-11,TXN,Texas Instruments Incorporated Common Stock,246407303413.0
-2026-12-11,NFLX,"Netflix, Inc. Common Stock",246379554180.0
-2026-12-11,CRWD,"CrowdStrike Holdings, Inc. Class A Common Stock",241901615409.0
-2026-12-11,AMAT,"Applied Materials, Inc. Common Stock",235396873543.0
-2026-12-11,LIN,Linde plc Ordinary Shares,233219150570.0
-2026-12-11,LRCX,Lam Research Corporation Common Stock,222058882815.0
-2026-12-11,GILD,"Gilead Sciences, Inc. Common Stock",210088554439.0
-2026-12-11,SHOP,Shopify Inc. Class A Subordinate Voting Shares,188089518301.0
-2026-12-11,PEP,"PepsiCo, Inc. Common Stock",184947462987.0
-2026-12-11,KLAC,KLA Corporation Common Stock,177150772663.0
-2026-12-11,TMUS,"T-Mobile US, Inc. Common Stock",171040742039.0
-2026-12-11,QCOM,QUALCOMM Incorporated Common Stock,162570450000.0
-2026-12-11,ARM,Arm Holdings plc American Depositary Shares,161800241619.0
-2026-12-11,ADI,"Analog Devices, Inc. Common Stock",158264769059.0
-2026-12-11,APP,Applovin Corporation Class A Common Stock,145244968170.0
-2026-12-11,ISRG,"Intuitive Surgical, Inc. Common Stock",137142654152.0
-2026-12-11,VRTX,Vertex Pharmaceuticals Incorporated Common Stock,132952620869.0
-2026-12-11,MRVL,"Marvell Technology, Inc. Common Stock",127504731180.0
-2026-12-11,FTNT,"Fortinet, Inc. Common Stock",125902432702.0
-2026-12-11,ADP,"Automatic Data Processing, Inc. Common Stock",124921622256.0
-2026-12-11,PDD,PDD Holdings Inc. American Depositary Shares,124476020602.0
-2026-12-11,SBUX,Starbucks Corporation Common Stock,118798420000.0
-2026-12-11,STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),115802101435.0
-2026-12-11,BKNG,Booking Holdings Inc. Common Stock,112782295624.0
-2026-12-11,WDC,Western Digital Corporation Common Stock,111020538353.0
-2026-12-11,SNDK,Sandisk Corporation Common Stock,109427745615.0
-2026-12-11,MAR,Marriott International Class A Common Stock,108458276972.0
-2026-12-11,ABNB,"Airbnb, Inc. Class A Common Stock",108148892202.0
-2026-12-11,REGN,"Regeneron Pharmaceuticals, Inc. Common Stock",107130602780.0
-2026-12-11,MRNA,"Moderna, Inc. Common Stock",96522333586.0
-2026-12-11,CMCSA,Comcast Corporation Class A Common Stock,93355956547.0
-2026-12-11,CSX,CSX Corporation Common Stock,88833359740.0
-2026-12-11,CTAS,Cintas Corporation Common Stock,87471672237.0
-2026-12-11,SNPS,"Synopsys, Inc. Common Stock",84741724861.0
-2026-12-11,MNST,Monster Beverage Corporation,83840235619.0
-2026-12-11,MDLZ,"Mondelez International, Inc. Class A Common Stock",82747854835.0
-2026-12-11,CDNS,"Cadence Design Systems, Inc. Common Stock",81575620490.0
-2026-12-11,CEG,Constellation Energy Corporation Common Stock ,81543145562.0
-2026-12-11,ADBE,Adobe Inc. Common Stock,79439612000.0
-2026-12-11,INTU,Intuit Inc. Common Stock,73705067550.0
-2026-12-11,ORLY,"O'Reilly Automotive, Inc. Common Stock",72946332266.0
-2026-12-11,DASH,"DoorDash, Inc. Class A Common Stock",72520302899.0
-2026-12-11,HON,Honeywell International Inc. Common Stock,72087987364.0
-2026-12-11,MELI,"MercadoLibre, Inc. Common Stock",72025960537.0
-2026-12-11,AEP,"American Electric Power Company, Inc. Common Stock",67559381763.0
-2026-12-11,NXPI,NXP Semiconductors N.V. Common Stock,63320751645.0
-2026-12-11,DDOG,"Datadog, Inc. Class A Common Stock",62973040699.0
-2026-12-11,MPWR,"Monolithic Power Systems, Inc. Common Stock",62834154240.0
-2026-12-11,ROST,"Ross Stores, Inc. Common Stock",60396144087.0
-2026-12-11,FAST,Fastenal Company Common Stock,59304013915.0
-2026-12-11,PCAR,PACCAR Inc. Common Stock,56209708924.0
-2026-12-11,IDXX,"IDEXX Laboratories, Inc. Common Stock",55712131569.0
-2026-12-11,CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,52298304549.0
-2026-12-11,HONA,Honeywell Aerospace Inc. Common Stock ,51860067733.0
-2026-12-11,FANG,"Diamondback Energy, Inc. Common Stock",50403753693.0
-2026-12-11,LITE,Lumentum Holdings Inc. Common Stock,50119913000.0
-2026-12-11,XEL,Xcel Energy Inc. Common Stock,50005228871.0
-2026-12-11,ADSK,"Autodesk, Inc. Common Stock",48012640000.0
-2026-12-11,KDP,Keurig Dr Pepper Inc. Common Stock,47254057063.0
-2026-12-11,ROP,"Roper Technologies, Inc. Common Stock",46801645253.0
-2026-12-11,BKR,Baker Hughes Company Class A Common Stock,46386695474.0
-2026-12-11,TRI,Thomson Reuters Corporation Common Shares,46102684881.0
-2026-12-11,EXC,Exelon Corporation Common Stock,45990808726.0
-2026-12-11,PYPL,"PayPal Holdings, Inc. Common Stock",45313240814.0
-2026-12-11,FER,Ferrovial N.V. Ordinary Shares,42469591101.0
-2026-12-11,TTWO,"Take-Two Interactive Software, Inc. Common Stock",42291526939.0
-2026-12-11,PAYX,"Paychex, Inc. Common Stock",40111879698.0
-2026-12-11,WDAY,"Workday, Inc. Class A Common Stock",39598440000.0
-2026-12-11,RKLB,Rocket Lab Corporation Common Stock,35772383789.0
-2026-12-11,GEHC,GE HealthCare Technologies Inc. Common Stock ,35194408765.0
-2026-12-11,ODFL,"Old Dominion Freight Line, Inc. Common Stock",34771291161.0
-2026-12-11,TER,"Teradyne, Inc. Common Stock",32951689946.0
-2026-12-11,AXON,"Axon Enterprise, Inc. Common Stock",31362994700.0
-2026-12-11,ALAB,"Astera Labs, Inc. Common Stock",31312208736.0
-2026-12-11,MCHP,Microchip Technology Incorporated Common Stock,31113264756.0
-2026-12-11,CPRT,"Copart, Inc. (DE) Common Stock",29579250051.0
-2026-12-11,DXCM,"DexCom, Inc. Common Stock",28377835655.0
-2026-12-11,MSTR,Strategy Inc Common Stock Class A,27136283500.0
-2026-12-11,NBIS,Nebius Group N.V. Class A Ordinary Shares,26422725955.0
-2026-12-11,CRWV,"CoreWeave, Inc. Class A Common Stock",24430603055.0
-2026-12-11,ALNY,"Alnylam Pharmaceuticals, Inc. Common Stock",23240848188.0
+2026-12-12,AAPL,Apple Inc. Common Stock,4918416997900.0
+2026-12-12,GOOGL,Alphabet Inc. Class A Common Stock,3304196910000.0
+2026-12-12,MSFT,Microsoft Corporation Common Stock,3266485935643.0
+2026-12-12,GOOG,Alphabet Inc. Class C Capital Stock,3254959440000.0
+2026-12-12,NVDA,NVIDIA Corporation Common Stock,3057840000000.0
+2026-12-12,AMZN,"Amazon.com, Inc. Common Stock",2727289743539.0
+2026-12-12,SPCX,Space Exploration Technologies Corp. Class A Common Stock,1967624510160.0
+2026-12-12,META,"Meta Platforms, Inc. Class A Common Stock",1757875984863.0
+2026-12-12,AVGO,Broadcom Inc. Common Stock,1674135861805.0
+2026-12-12,TSLA,"Tesla, Inc. Common Stock",1379828743790.0
+2026-12-12,WMT,Walmart Inc. Common Stock,983315591934.0
+2026-12-12,MU,"Micron Technology, Inc. Common Stock",856867949279.0
+2026-12-12,AMD,"Advanced Micro Devices, Inc. Common Stock",696315880784.0
+2026-12-12,ASML,ASML Holding N.V. New York Registry Shares,506219123741.0
+2026-12-12,COST,Costco Wholesale Corporation Common Stock,465181553041.0
+2026-12-12,CSCO,"Cisco Systems, Inc. Common Stock (DE)",463592481957.0
+2026-12-12,PLTR,Palantir Technologies Inc. Class A Common Stock,433275835775.0
+2026-12-12,PANW,"Palo Alto Networks, Inc. Common Stock",361051170000.0
+2026-12-12,INTC,Intel Corporation Common Stock,290385025000.0
+2026-12-12,AMGN,Amgen Inc. Common Stock,255375132659.0
+2026-12-12,NFLX,"Netflix, Inc. Common Stock",254119978507.0
+2026-12-12,TXN,Texas Instruments Incorporated Common Stock,251780272871.0
+2026-12-12,AMAT,"Applied Materials, Inc. Common Stock",246181862793.0
+2026-12-12,CRWD,"CrowdStrike Holdings, Inc. Class A Common Stock",238428505133.0
+2026-12-12,LIN,Linde plc Ordinary Shares,231575630641.0
+2026-12-12,LRCX,Lam Research Corporation Common Stock,227324138580.0
+2026-12-12,SHOP,Shopify Inc. Class A Subordinate Voting Shares,207708978999.0
+2026-12-12,GILD,"Gilead Sciences, Inc. Common Stock",206156681033.0
+2026-12-12,KLAC,KLA Corporation Common Stock,184981576897.0
+2026-12-12,PEP,"PepsiCo, Inc. Common Stock",184657987194.0
+2026-12-12,TMUS,"T-Mobile US, Inc. Common Stock",167566328006.0
+2026-12-12,ARM,Arm Holdings plc American Depositary Shares,167104557050.0
+2026-12-12,QCOM,QUALCOMM Incorporated Common Stock,166556200000.0
+2026-12-12,ADI,"Analog Devices, Inc. Common Stock",163540422253.0
+2026-12-12,APP,Applovin Corporation Class A Common Stock,148611200381.0
+2026-12-12,ISRG,"Intuitive Surgical, Inc. Common Stock",139544895118.0
+2026-12-12,VRTX,Vertex Pharmaceuticals Incorporated Common Stock,132186937093.0
+2026-12-12,MRVL,"Marvell Technology, Inc. Common Stock",130903335145.0
+2026-12-12,PDD,PDD Holdings Inc. American Depositary Shares,130340414025.0
+2026-12-12,FTNT,"Fortinet, Inc. Common Stock",127163561972.0
+2026-12-12,ADP,"Automatic Data Processing, Inc. Common Stock",122872820804.0
+2026-12-12,SBUX,Starbucks Corporation Common Stock,117145275000.0
+2026-12-12,STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),116956793813.0
+2026-12-12,BKNG,Booking Holdings Inc. Common Stock,115563738325.0
+2026-12-12,WDC,Western Digital Corporation Common Stock,113730638820.0
+2026-12-12,ABNB,"Airbnb, Inc. Class A Common Stock",111386249707.0
+2026-12-12,SNDK,Sandisk Corporation Common Stock,109530194060.0
+2026-12-12,REGN,"Regeneron Pharmaceuticals, Inc. Common Stock",107685083305.0
+2026-12-12,MAR,Marriott International Class A Common Stock,107559586627.0
+2026-12-12,MRNA,"Moderna, Inc. Common Stock",95170899530.0
+2026-12-12,CMCSA,Comcast Corporation Class A Common Stock,93640037054.0
+2026-12-12,CSX,CSX Corporation Common Stock,89109869471.0
+2026-12-12,CTAS,Cintas Corporation Common Stock,88551716490.0
+2026-12-12,MNST,Monster Beverage Corporation,83624909308.0
+2026-12-12,SNPS,"Synopsys, Inc. Common Stock",83383021041.0
+2026-12-12,CDNS,"Cadence Design Systems, Inc. Common Stock",82346625480.0
+2026-12-12,MDLZ,"Mondelez International, Inc. Class A Common Stock",81760500900.0
+2026-12-12,ADBE,Adobe Inc. Common Stock,80910788000.0
+2026-12-12,CEG,Constellation Energy Corporation Common Stock ,79403748458.0
+2026-12-12,DASH,"DoorDash, Inc. Class A Common Stock",75140520648.0
+2026-12-12,MELI,"MercadoLibre, Inc. Common Stock",73770437494.0
+2026-12-12,INTU,Intuit Inc. Common Stock,73261522350.0
+2026-12-12,ORLY,"O'Reilly Automotive, Inc. Common Stock",72665615210.0
+2026-12-12,HON,Honeywell International Inc. Common Stock,72281576060.0
+2026-12-12,MPWR,"Monolithic Power Systems, Inc. Common Stock",66384464640.0
+2026-12-12,AEP,"American Electric Power Company, Inc. Common Stock",65969364880.0
+2026-12-12,NXPI,NXP Semiconductors N.V. Common Stock,63477024498.0
+2026-12-12,ROST,"Ross Stores, Inc. Common Stock",60520180402.0
+2026-12-12,FAST,Fastenal Company Common Stock,60130070986.0
+2026-12-12,DDOG,"Datadog, Inc. Class A Common Stock",59644228434.0
+2026-12-12,PCAR,PACCAR Inc. Common Stock,56367660523.0
+2026-12-12,IDXX,"IDEXX Laboratories, Inc. Common Stock",55954005403.0
+2026-12-12,LITE,Lumentum Holdings Inc. Common Stock,52157035000.0
+2026-12-12,CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,51417020242.0
+2026-12-12,HONA,Honeywell Aerospace Inc. Common Stock ,51305262020.0
+2026-12-12,XEL,Xcel Energy Inc. Common Stock,48461520824.0
+2026-12-12,ADSK,"Autodesk, Inc. Common Stock",47704800000.0
+2026-12-12,FANG,"Diamondback Energy, Inc. Common Stock",47450157935.0
+2026-12-12,KDP,Keurig Dr Pepper Inc. Common Stock,47039914810.0
+2026-12-12,ROP,"Roper Technologies, Inc. Common Stock",46284675093.0
+2026-12-12,PYPL,"PayPal Holdings, Inc. Common Stock",46084922373.0
+2026-12-12,BKR,Baker Hughes Company Class A Common Stock,46058979578.0
+2026-12-12,TRI,Thomson Reuters Corporation Common Shares,45513180825.0
+2026-12-12,EXC,Exelon Corporation Common Stock,45111146543.0
+2026-12-12,FER,Ferrovial N.V. Ordinary Shares,43717130843.0
+2026-12-12,TTWO,"Take-Two Interactive Software, Inc. Common Stock",43420424272.0
+2026-12-12,PAYX,"Paychex, Inc. Common Stock",39367880509.0
+2026-12-12,WDAY,"Workday, Inc. Class A Common Stock",39034380000.0
+2026-12-12,GEHC,GE HealthCare Technologies Inc. Common Stock ,35438563194.0
+2026-12-12,RKLB,Rocket Lab Corporation Common Stock,35279407475.0
+2026-12-12,TER,"Teradyne, Inc. Common Stock",35271703746.0
+2026-12-12,ODFL,"Old Dominion Freight Line, Inc. Common Stock",34839284324.0
+2026-12-12,ALAB,"Astera Labs, Inc. Common Stock",32698230591.0
+2026-12-12,MCHP,Microchip Technology Incorporated Common Stock,32364979098.0
+2026-12-12,AXON,"Axon Enterprise, Inc. Common Stock",32108104014.0
+2026-12-12,DXCM,"DexCom, Inc. Common Stock",28952180075.0
+2026-12-12,CPRT,"Copart, Inc. (DE) Common Stock",27912398080.0
+2026-12-12,MSTR,Strategy Inc Common Stock Class A,25413076703.0
+2026-12-12,NBIS,Nebius Group N.V. Class A Ordinary Shares,24685814693.0
+2026-12-12,CRWV,"CoreWeave, Inc. Class A Common Stock",22941741996.0
+2026-12-12,ALNY,"Alnylam Pharmaceuticals, Inc. Common Stock",22897967993.0
