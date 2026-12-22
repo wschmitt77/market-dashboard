@@ -1,247 +1,247 @@
-[19:50:33] fetch start; 40 tickers, 34 FRED series
-[19:50:37]    (prices/bulk took 4.3s)
-[19:50:37] yfinance bulk: 40/40 tickers
-[19:50:37] prices/QQQ: ok source=yfinance rows=6989 last_date=2026-12-18
-[19:50:37]    (prices/QQQ took 0.0s)
-[19:50:37] prices/IVV: ok source=yfinance rows=6686 last_date=2026-12-18
-[19:50:37]    (prices/IVV took 0.0s)
-[19:50:37] prices/TQQQ: ok source=yfinance rows=4240 last_date=2026-12-18
-[19:50:37]    (prices/TQQQ took 0.0s)
-[19:50:37] prices/SPY: ok source=yfinance rows=8676 last_date=2026-12-18
-[19:50:37]    (prices/SPY took 0.0s)
-[19:50:37] prices/XLK: ok source=yfinance rows=7161 last_date=2026-12-18
-[19:50:37]    (prices/XLK took 0.0s)
-[19:50:37] prices/XLY: ok source=yfinance rows=7041 last_date=2026-12-18
-[19:50:37]    (prices/XLY took 0.0s)
-[19:50:37] prices/XLC: ok source=yfinance rows=2138 last_date=2026-12-18
-[19:50:37]    (prices/XLC took 0.0s)
-[19:50:37] prices/XLF: ok source=yfinance rows=7161 last_date=2026-12-18
-[19:50:37]    (prices/XLF took 0.0s)
-[19:50:37] prices/XLV: ok source=yfinance rows=7041 last_date=2026-12-18
-[19:50:37]    (prices/XLV took 0.0s)
-[19:50:37] prices/XLI: ok source=yfinance rows=7161 last_date=2026-12-18
-[19:50:37]    (prices/XLI took 0.0s)
-[19:50:37] prices/XLE: ok source=yfinance rows=7041 last_date=2026-12-18
-[19:50:37]    (prices/XLE took 0.0s)
-[19:50:38] prices/XLP: ok source=yfinance rows=7041 last_date=2026-12-18
-[19:50:38]    (prices/XLP took 0.0s)
-[19:50:38] prices/XLU: ok source=yfinance rows=7041 last_date=2026-12-18
-[19:50:38]    (prices/XLU took 0.0s)
-[19:50:38] prices/XLRE: ok source=yfinance rows=2816 last_date=2026-12-18
-[19:50:38]    (prices/XLRE took 0.0s)
-[19:50:38] prices/XLB: ok source=yfinance rows=7041 last_date=2026-12-18
-[19:50:38]    (prices/XLB took 0.0s)
-[19:50:38] prices/RSP: ok source=yfinance rows=5948 last_date=2026-12-18
-[19:50:38]    (prices/RSP took 0.0s)
-[19:50:38] prices/QQQE: ok source=yfinance rows=3709 last_date=2026-12-18
-[19:50:38]    (prices/QQQE took 0.0s)
-[19:50:38] prices/SPHB: ok source=yfinance rows=3996 last_date=2026-12-18
-[19:50:38]    (prices/SPHB took 0.0s)
-[19:50:38] prices/SPLV: ok source=yfinance rows=3997 last_date=2026-12-18
-[19:50:38]    (prices/SPLV took 0.0s)
-[19:50:38] prices/SMH: ok source=yfinance rows=6676 last_date=2026-12-18
-[19:50:38]    (prices/SMH took 0.0s)
-[19:50:38] prices/IWM: ok source=yfinance rows=6681 last_date=2026-12-18
-[19:50:38]    (prices/IWM took 0.0s)
-[19:50:38] prices/HYG: ok source=yfinance rows=4956 last_date=2026-12-18
-[19:50:38]    (prices/HYG took 0.0s)
-[19:50:38] prices/IEF: ok source=yfinance rows=6138 last_date=2026-12-18
-[19:50:38]    (prices/IEF took 0.0s)
-[19:50:38] prices/UUP: ok source=yfinance rows=4984 last_date=2026-12-18
-[19:50:38]    (prices/UUP took 0.0s)
-[19:50:38] prices/TLT: ok source=yfinance rows=6138 last_date=2026-12-18
-[19:50:38]    (prices/TLT took 0.0s)
-[19:50:38] prices/GLD: ok source=yfinance rows=5556 last_date=2026-12-18
-[19:50:38]    (prices/GLD took 0.0s)
-[19:50:38] prices/QLD: ok source=yfinance rows=5157 last_date=2026-12-18
-[19:50:38]    (prices/QLD took 0.0s)
-[19:50:38] prices/SSO: ok source=yfinance rows=5157 last_date=2026-12-18
-[19:50:38]    (prices/SSO took 0.0s)
-[19:50:38] prices/UPRO: ok source=yfinance rows=4399 last_date=2026-12-18
-[19:50:38]    (prices/UPRO took 0.0s)
-[19:50:38] prices/BIL: ok source=yfinance rows=5007 last_date=2026-12-18
-[19:50:38]    (prices/BIL took 0.0s)
-[19:50:38] prices/GC=F: ok source=yfinance rows=6670 last_date=2026-12-18
-[19:50:38]    (prices/GC=F took 0.0s)
-[19:50:38] prices/DIA: ok source=yfinance rows=7275 last_date=2026-12-18
-[19:50:38]    (prices/DIA took 0.0s)
-[19:50:38] prices/^VIX: ok source=yfinance rows=9472 last_date=2026-12-18
-[19:50:38]    (prices/^VIX took 0.1s)
-[19:50:38] prices/^VXN: ok source=yfinance rows=6516 last_date=2026-12-18
-[19:50:38]    (prices/^VXN took 0.0s)
-[19:50:38] prices/^NDX: ok source=yfinance rows=10463 last_date=2026-12-18
-[19:50:38]    (prices/^NDX took 0.1s)
-[19:50:38] prices/^GSPC: ok source=yfinance rows=24917 last_date=2026-12-18
-[19:50:38]    (prices/^GSPC took 0.1s)
-[19:50:38] prices/^MOVE: ok source=yfinance rows=5960 last_date=2026-12-18
-[19:50:38]    (prices/^MOVE took 0.0s)
-[19:50:39] prices/^IRX: ok source=yfinance rows=16727 last_date=2026-12-18
-[19:50:39]    (prices/^IRX took 0.1s)
-[19:50:39] prices/^TNX: ok source=yfinance rows=16230 last_date=2026-12-18
-[19:50:39]    (prices/^TNX took 0.1s)
-[19:50:39] prices/^DJI: ok source=yfinance rows=8804 last_date=2026-12-18
-[19:50:39]    (prices/^DJI took 0.0s)
-[19:50:39] FRED via fredgraph.csv (no FRED_API_KEY secret set)
-[19:50:55] fred/DGS10: kept_previous 
-[19:50:55]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
-[19:50:55]    (fred/DGS10 took 16.6s)
-[19:51:12] fred/DGS2: kept_previous 
-[19:51:12]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
-[19:51:12]    (fred/DGS2 took 16.6s)
-[19:51:28] fred/DGS1: kept_previous 
-[19:51:28]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
-[19:51:28]    (fred/DGS1 took 16.6s)
-[19:51:28] fred/DGS6MO: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DGS6MO took 0.0s)
-[19:51:28] fred/DGS3MO: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DGS3MO took 0.0s)
-[19:51:28] fred/DTB3: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DTB3 took 0.0s)
-[19:51:28] fred/DFII10: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DFII10 took 0.0s)
-[19:51:28] fred/T10Y2Y: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/T10Y2Y took 0.0s)
-[19:51:28] fred/T10Y3M: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/T10Y3M took 0.0s)
-[19:51:28] fred/T10YIE: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/T10YIE took 0.0s)
-[19:51:28] fred/T5YIFR: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/T5YIFR took 0.0s)
-[19:51:28] fred/BAMLH0A0HYM2: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/BAMLH0A0HYM2 took 0.0s)
-[19:51:28] fred/BAMLC0A0CM: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/BAMLC0A0CM took 0.0s)
-[19:51:28] fred/VIXCLS: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/VIXCLS took 0.0s)
-[19:51:28] fred/DTWEXBGS: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DTWEXBGS took 0.0s)
-[19:51:28] fred/DCOILWTICO: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DCOILWTICO took 0.0s)
-[19:51:28] fred/DFF: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/DFF took 0.0s)
-[19:51:28] fred/WALCL: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/WALCL took 0.0s)
-[19:51:28] fred/WTREGEN: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/WTREGEN took 0.0s)
-[19:51:28] fred/RRPONTSYD: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/RRPONTSYD took 0.0s)
-[19:51:28] fred/NFCI: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/NFCI took 0.0s)
-[19:51:28] fred/ICSA: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/ICSA took 0.0s)
-[19:51:28] fred/CCSA: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/CCSA took 0.0s)
-[19:51:28] fred/UMCSENT: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/UMCSENT took 0.0s)
-[19:51:28] fred/MICH: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/MICH took 0.0s)
-[19:51:28] fred/GASREGW: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/GASREGW took 0.0s)
-[19:51:28] fred/CPIAUCSL: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/CPIAUCSL took 0.0s)
-[19:51:28] fred/CPILFESL: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/CPILFESL took 0.0s)
-[19:51:28] fred/PCEPILFE: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/PCEPILFE took 0.0s)
-[19:51:28] fred/UNRATE: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/UNRATE took 0.0s)
-[19:51:28] fred/PAYEMS: kept_previous 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/PAYEMS took 0.0s)
-[19:51:28] fred/SP500: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/SP500 took 0.0s)
-[19:51:28] fred/NASDAQ100: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/NASDAQ100 took 0.0s)
-[19:51:28] fred/GDPNOW: failed 
-[19:51:28]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
-[19:51:28]    (fred/GDPNOW took 0.0s)
-[19:51:46] fred/DGS3MO: ok source=treasury.gov daily yield curve rows=7002 last_date=2026-12-18
-[19:51:46] fred/DGS6MO: ok source=treasury.gov daily yield curve rows=6995 last_date=2026-12-18
-[19:51:46] fred/DGS1: ok source=treasury.gov daily yield curve rows=6995 last_date=2026-12-18
-[19:51:46] fred/DGS2: ok source=treasury.gov daily yield curve rows=6995 last_date=2026-12-18
-[19:51:46] fred/DGS10: ok source=treasury.gov daily yield curve rows=7005 last_date=2026-12-18
-[19:51:46] fred/DTB3: ok source=treasury.gov daily yield curve rows=7002 last_date=2026-12-18
-[19:51:46] fred/T10Y2Y: ok source=treasury.gov (10y − 2y) rows=6995 last_date=2026-12-18
-[19:51:46] fred/T10Y3M: ok source=treasury.gov (10y − 3m) rows=6992 last_date=2026-12-18
-[19:52:01] fred/DFII10: ok source=treasury.gov daily real yield curve rows=5995 last_date=2026-12-18
-[19:52:02] fred/DFF: ok source=Yahoo ZQ=F (30-day fed funds futures, 100 − price) rows=1293 last_date=2026-12-18
-[19:52:02] fred/DCOILWTICO: ok source=Yahoo CL=F (WTI front month) rows=1292 last_date=2026-12-18
-[19:52:02] fred/VIXCLS: ok source=Yahoo ^VIX rows=1292 last_date=2026-12-18
-[19:52:02] fred/DTWEXBGS: ok source=Yahoo DXY (dollar index; proxy for the broad index) rows=1292 last_date=2026-12-18
-[19:52:03] fred/NFCI: ok source=Chicago Fed NFCI csv rows=2886 last_date=2026-04-24
-[19:52:03] fred/CPIAUCSL: ok source=BLS public API CUSR0000SA0 rows=34 last_date=2026-11-01
-[19:52:03] fred/CPILFESL: ok source=BLS public API CUSR0000SA0L1E rows=34 last_date=2026-11-01
-[19:52:04] fred/UNRATE: ok source=BLS public API LNS14000000 rows=34 last_date=2026-11-01
-[19:52:05] fred/PAYEMS: ok source=BLS public API CES0000000001 rows=35 last_date=2026-11-01
-[19:52:05]    (fred/fallbacks took 36.7s)
-[19:52:05] cboe/VIX: ok rows=9341 last_date=2026-12-18
-[19:52:05]    (cboe/VIX took 0.3s)
-[19:52:06] cboe/VIX3M: ok rows=4340 last_date=2026-12-18
-[19:52:06]    (cboe/VIX3M took 0.1s)
-[19:52:06] cboe/VIX9D: ok rows=4014 last_date=2026-12-18
-[19:52:06]    (cboe/VIX9D took 0.2s)
-[19:52:06] cboe/VXN: ok rows=4346 last_date=2026-12-18
-[19:52:06]    (cboe/VXN took 0.1s)
-[19:52:06] cboe/SKEW: ok rows=9294 last_date=2026-12-18
-[19:52:06]    (cboe/SKEW took 0.1s)
-[19:52:11] misc/qqq_holdings: failed 
-[19:52:11]    error: RuntimeError: HTTP 406 for https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ
-[19:52:11]    (misc/qqq_holdings took 4.6s)
-[19:52:43] breadth/spx: ok symbols=503 with_data=503 rows=536 last_date=2026-12-18
-[19:52:43]    (breadth/spx took 32.8s)
-[19:53:05] breadth/ndx: nasdaq api: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20); holdings: qqq_holdings.csv not available; wikipedia: no constituents table found (18 tables; largest 41x4:Year,Closing leve,Change in In,Change in In; 34x2:vteStock mar,vteStock mar; 31x3:Milestone (c,Date of Reco,Trading Days); using previous constituent list
-[19:53:11] breadth/ndx: ok symbols=101 with_data=101 rows=536 last_date=2026-12-18
-[19:53:11]    (breadth/ndx took 27.9s)
-[19:53:11] misc/aaa_gas: ok rows=45 regular=3.3403
-[19:53:11]    (misc/aaa_gas took 0.1s)
-[19:53:12] misc/gdpnow: failed 
-[19:53:12]    error: RuntimeError: estimate not found; html near 'estimate': ontent="GDPNow forecasting model provides a &quot;nowcast&quot; of the official estimate prior to its release by estimating GDP growth using a methodology similar to the one used by the US Bureau of Economic Analysis." /> <meta name="t || onten
-[19:53:12]    (misc/gdpnow took 0.9s)
-[19:53:12] misc/cleveland_nowcast: ok rows=16 tables=3
-[19:53:12]    (misc/cleveland_nowcast took 0.3s)
-[19:53:14] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/
-[19:53:16] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/
-[19:53:23] misc/ism: failed 
-[19:53:23]    error: RuntimeError: no PMI number parsed; text near first 'PMI':  grecaptcha.ready(function() { grecaptcha.execute('6Lf3-A0aAAAAAP72ObXbJOz6cPF-VD6GwP6Zw-oP', {action: 'captcha_resp'}).then(function(token) { document.getElementById('rtoken').value = token; document.captcha_form.submit(); }); }); 
-[19:53:23]    (misc/ism took 10.9s)
-[19:53:25] misc/cboe_putcall: ok rows=51 equity_pc=0.52
-[19:53:25]    (misc/cboe_putcall took 1.4s)
-[19:53:29] misc/sp500_pe: kept_previous 
-[19:53:29]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
-[19:53:29]    (misc/sp500_pe took 4.7s)
-[19:53:34] misc/shiller_cape: kept_previous 
-[19:53:34]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
-[19:53:34]    (misc/shiller_cape took 4.6s)
-[19:53:39] misc/calendar: ok fomc=56 cpi=14 nfp=14
-[19:53:39]    error: cpi: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm; nfp: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/empsit.htm
-[19:53:39]    (misc/calendar took 5.3s)
-[19:53:39] done: 69/90 sources ok
+[17:35:18] fetch start; 40 tickers, 34 FRED series
+[17:35:23]    (prices/bulk took 4.9s)
+[17:35:23] yfinance bulk: 39/40 tickers
+[17:35:23] prices/QQQ: ok source=yfinance rows=6990 last_date=2026-12-21
+[17:35:23]    (prices/QQQ took 0.0s)
+[17:35:23] prices/IVV: ok source=yfinance rows=6687 last_date=2026-12-21
+[17:35:23]    (prices/IVV took 0.0s)
+[17:35:23] prices/TQQQ: ok source=yfinance rows=4241 last_date=2026-12-21
+[17:35:23]    (prices/TQQQ took 0.0s)
+[17:35:23] prices/SPY: ok source=yfinance rows=8677 last_date=2026-12-21
+[17:35:23]    (prices/SPY took 0.0s)
+[17:35:23] prices/XLK: ok source=yfinance rows=7162 last_date=2026-12-21
+[17:35:23]    (prices/XLK took 0.0s)
+[17:35:23] prices/XLY: ok source=yfinance rows=7042 last_date=2026-12-21
+[17:35:23]    (prices/XLY took 0.0s)
+[17:35:23] prices/XLC: ok source=yfinance rows=2139 last_date=2026-12-21
+[17:35:23]    (prices/XLC took 0.0s)
+[17:35:23] prices/XLF: ok source=yfinance rows=7162 last_date=2026-12-21
+[17:35:23]    (prices/XLF took 0.1s)
+[17:35:23] prices/XLV: ok source=yfinance rows=7042 last_date=2026-12-21
+[17:35:23]    (prices/XLV took 0.1s)
+[17:35:24] prices/XLI: ok source=yfinance rows=7162 last_date=2026-12-21
+[17:35:24]    (prices/XLI took 0.0s)
+[17:35:24] prices/XLE: ok source=yfinance rows=7042 last_date=2026-12-21
+[17:35:24]    (prices/XLE took 0.0s)
+[17:35:24] prices/XLP: ok source=yfinance rows=7042 last_date=2026-12-21
+[17:35:24]    (prices/XLP took 0.0s)
+[17:35:24] prices/XLU: ok source=yfinance rows=7042 last_date=2026-12-21
+[17:35:24]    (prices/XLU took 0.1s)
+[17:35:24] prices/XLRE: ok source=yfinance rows=2817 last_date=2026-12-21
+[17:35:24]    (prices/XLRE took 0.0s)
+[17:35:24] prices/XLB: ok source=yfinance rows=7042 last_date=2026-12-21
+[17:35:24]    (prices/XLB took 0.1s)
+[17:35:24] prices/RSP: ok source=yfinance rows=5949 last_date=2026-12-21
+[17:35:24]    (prices/RSP took 0.0s)
+[17:35:24] prices/QQQE: ok source=yfinance rows=3710 last_date=2026-12-21
+[17:35:24]    (prices/QQQE took 0.0s)
+[17:35:24] prices/SPHB: ok source=yahoo rows=4033 last_date=2026-12-18
+[17:35:24]    (prices/SPHB took 0.1s)
+[17:35:24] prices/SPLV: ok source=yfinance rows=3998 last_date=2026-12-21
+[17:35:24]    (prices/SPLV took 0.0s)
+[17:35:24] prices/SMH: ok source=yfinance rows=6677 last_date=2026-12-21
+[17:35:24]    (prices/SMH took 0.0s)
+[17:35:24] prices/IWM: ok source=yfinance rows=6682 last_date=2026-12-21
+[17:35:24]    (prices/IWM took 0.0s)
+[17:35:24] prices/HYG: ok source=yfinance rows=4957 last_date=2026-12-21
+[17:35:24]    (prices/HYG took 0.0s)
+[17:35:24] prices/IEF: ok source=yfinance rows=6139 last_date=2026-12-21
+[17:35:24]    (prices/IEF took 0.1s)
+[17:35:24] prices/UUP: ok source=yfinance rows=4985 last_date=2026-12-21
+[17:35:24]    (prices/UUP took 0.0s)
+[17:35:24] prices/TLT: ok source=yfinance rows=6139 last_date=2026-12-21
+[17:35:24]    (prices/TLT took 0.1s)
+[17:35:25] prices/GLD: ok source=yfinance rows=5557 last_date=2026-12-21
+[17:35:25]    (prices/GLD took 0.1s)
+[17:35:25] prices/QLD: ok source=yfinance rows=5158 last_date=2026-12-21
+[17:35:25]    (prices/QLD took 0.1s)
+[17:35:25] prices/SSO: ok source=yfinance rows=5158 last_date=2026-12-21
+[17:35:25]    (prices/SSO took 0.0s)
+[17:35:25] prices/UPRO: ok source=yfinance rows=4400 last_date=2026-12-21
+[17:35:25]    (prices/UPRO took 0.1s)
+[17:35:25] prices/BIL: ok source=yfinance rows=5008 last_date=2026-12-21
+[17:35:25]    (prices/BIL took 0.0s)
+[17:35:25] prices/GC=F: ok source=yfinance rows=6671 last_date=2026-12-21
+[17:35:25]    (prices/GC=F took 0.0s)
+[17:35:25] prices/DIA: ok source=yfinance rows=7276 last_date=2026-12-21
+[17:35:25]    (prices/DIA took 0.0s)
+[17:35:25] prices/^VIX: ok source=yfinance rows=9473 last_date=2026-12-21
+[17:35:25]    (prices/^VIX took 0.1s)
+[17:35:25] prices/^VXN: ok source=yfinance rows=6517 last_date=2026-12-21
+[17:35:25]    (prices/^VXN took 0.0s)
+[17:35:25] prices/^NDX: ok source=yfinance rows=10464 last_date=2026-12-21
+[17:35:25]    (prices/^NDX took 0.1s)
+[17:35:25] prices/^GSPC: ok source=yfinance rows=24918 last_date=2026-12-21
+[17:35:25]    (prices/^GSPC took 0.1s)
+[17:35:25] prices/^MOVE: ok source=yfinance rows=5961 last_date=2026-12-21
+[17:35:25]    (prices/^MOVE took 0.0s)
+[17:35:25] prices/^IRX: ok source=yfinance rows=16728 last_date=2026-12-21
+[17:35:25]    (prices/^IRX took 0.1s)
+[17:35:25] prices/^TNX: ok source=yfinance rows=16231 last_date=2026-12-21
+[17:35:25]    (prices/^TNX took 0.1s)
+[17:35:25] prices/^DJI: ok source=yfinance rows=8805 last_date=2026-12-21
+[17:35:25]    (prices/^DJI took 0.0s)
+[17:35:25] FRED via fredgraph.csv (no FRED_API_KEY secret set)
+[17:35:42] fred/DGS10: kept_previous 
+[17:35:42]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
+[17:35:42]    (fred/DGS10 took 16.6s)
+[17:35:59] fred/DGS2: kept_previous 
+[17:35:59]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
+[17:35:59]    (fred/DGS2 took 16.6s)
+[17:36:15] fred/DGS1: kept_previous 
+[17:36:15]    error: fredgraph: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)
+[17:36:15]    (fred/DGS1 took 16.6s)
+[17:36:15] fred/DGS6MO: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DGS6MO took 0.0s)
+[17:36:15] fred/DGS3MO: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DGS3MO took 0.0s)
+[17:36:15] fred/DTB3: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DTB3 took 0.0s)
+[17:36:15] fred/DFII10: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DFII10 took 0.0s)
+[17:36:15] fred/T10Y2Y: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/T10Y2Y took 0.0s)
+[17:36:15] fred/T10Y3M: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/T10Y3M took 0.0s)
+[17:36:15] fred/T10YIE: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/T10YIE took 0.0s)
+[17:36:15] fred/T5YIFR: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/T5YIFR took 0.0s)
+[17:36:15] fred/BAMLH0A0HYM2: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/BAMLH0A0HYM2 took 0.0s)
+[17:36:15] fred/BAMLC0A0CM: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/BAMLC0A0CM took 0.0s)
+[17:36:15] fred/VIXCLS: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/VIXCLS took 0.0s)
+[17:36:15] fred/DTWEXBGS: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DTWEXBGS took 0.0s)
+[17:36:15] fred/DCOILWTICO: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DCOILWTICO took 0.0s)
+[17:36:15] fred/DFF: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/DFF took 0.0s)
+[17:36:15] fred/WALCL: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/WALCL took 0.0s)
+[17:36:15] fred/WTREGEN: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/WTREGEN took 0.0s)
+[17:36:15] fred/RRPONTSYD: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/RRPONTSYD took 0.0s)
+[17:36:15] fred/NFCI: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/NFCI took 0.0s)
+[17:36:15] fred/ICSA: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/ICSA took 0.0s)
+[17:36:15] fred/CCSA: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/CCSA took 0.0s)
+[17:36:15] fred/UMCSENT: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/UMCSENT took 0.0s)
+[17:36:15] fred/MICH: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/MICH took 0.0s)
+[17:36:15] fred/GASREGW: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/GASREGW took 0.0s)
+[17:36:15] fred/CPIAUCSL: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/CPIAUCSL took 0.0s)
+[17:36:15] fred/CPILFESL: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/CPILFESL took 0.0s)
+[17:36:15] fred/PCEPILFE: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/PCEPILFE took 0.0s)
+[17:36:15] fred/UNRATE: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/UNRATE took 0.0s)
+[17:36:15] fred/PAYEMS: kept_previous 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/PAYEMS took 0.0s)
+[17:36:15] fred/SP500: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/SP500 took 0.0s)
+[17:36:15] fred/NASDAQ100: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/NASDAQ100 took 0.0s)
+[17:36:15] fred/GDPNOW: failed 
+[17:36:15]    error: skipped: FRED unreachable from this runner (3 earlier timeouts)
+[17:36:15]    (fred/GDPNOW took 0.0s)
+[17:36:33] fred/DGS3MO: ok source=treasury.gov daily yield curve rows=7003 last_date=2026-12-21
+[17:36:33] fred/DGS6MO: ok source=treasury.gov daily yield curve rows=6996 last_date=2026-12-21
+[17:36:33] fred/DGS1: ok source=treasury.gov daily yield curve rows=6996 last_date=2026-12-21
+[17:36:33] fred/DGS2: ok source=treasury.gov daily yield curve rows=6996 last_date=2026-12-21
+[17:36:33] fred/DGS10: ok source=treasury.gov daily yield curve rows=7006 last_date=2026-12-21
+[17:36:33] fred/DTB3: ok source=treasury.gov daily yield curve rows=7003 last_date=2026-12-21
+[17:36:33] fred/T10Y2Y: ok source=treasury.gov (10y − 2y) rows=6996 last_date=2026-12-21
+[17:36:33] fred/T10Y3M: ok source=treasury.gov (10y − 3m) rows=6993 last_date=2026-12-21
+[17:36:48] fred/DFII10: ok source=treasury.gov daily real yield curve rows=5996 last_date=2026-12-21
+[17:36:49] fred/DCOILWTICO: ok source=Yahoo CL=F (WTI front month) rows=1293 last_date=2026-12-21
+[17:36:49] fred/DTWEXBGS: ok source=Yahoo DXY (dollar index; proxy for the broad index) rows=1293 last_date=2026-12-21
+[17:36:49] fred/VIXCLS: ok source=Yahoo ^VIX rows=1293 last_date=2026-12-21
+[17:36:49] fred/DFF: ok source=Yahoo ZQ=F (30-day fed funds futures, 100 − price) rows=1294 last_date=2026-12-21
+[17:36:49] fred/NFCI: ok source=Chicago Fed NFCI csv rows=2886 last_date=2026-04-24
+[17:36:49] fred/CPIAUCSL: ok source=BLS public API CUSR0000SA0 rows=34 last_date=2026-11-01
+[17:36:50] fred/CPILFESL: ok source=BLS public API CUSR0000SA0L1E rows=34 last_date=2026-11-01
+[17:36:51] fred/UNRATE: ok source=BLS public API LNS14000000 rows=34 last_date=2026-11-01
+[17:36:51] fred/PAYEMS: ok source=BLS public API CES0000000001 rows=35 last_date=2026-11-01
+[17:36:52]    (fred/fallbacks took 36.6s)
+[17:36:52] cboe/VIX: ok rows=9342 last_date=2026-12-21
+[17:36:52]    (cboe/VIX took 0.2s)
+[17:36:52] cboe/VIX3M: ok rows=4341 last_date=2026-12-21
+[17:36:52]    (cboe/VIX3M took 0.1s)
+[17:36:52] cboe/VIX9D: ok rows=4015 last_date=2026-12-21
+[17:36:52]    (cboe/VIX9D took 0.1s)
+[17:36:52] cboe/VXN: ok rows=4347 last_date=2026-12-21
+[17:36:52]    (cboe/VXN took 0.1s)
+[17:36:52] cboe/SKEW: ok rows=9295 last_date=2026-12-21
+[17:36:52]    (cboe/SKEW took 0.1s)
+[17:36:57] misc/qqq_holdings: failed 
+[17:36:57]    error: RuntimeError: HTTP 406 for https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ
+[17:36:57]    (misc/qqq_holdings took 4.6s)
+[17:37:28] breadth/spx: ok symbols=503 with_data=503 rows=537 last_date=2026-12-21
+[17:37:28]    (breadth/spx took 31.0s)
+[17:37:50] breadth/ndx: nasdaq api: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20); holdings: qqq_holdings.csv not available; wikipedia: no constituents table found (18 tables; largest 41x4:Year,Closing leve,Change in In,Change in In; 34x2:vteStock mar,vteStock mar; 31x3:Milestone (c,Date of Reco,Trading Days); using previous constituent list
+[17:37:55] breadth/ndx: ok symbols=101 with_data=101 rows=537 last_date=2026-12-21
+[17:37:55]    (breadth/ndx took 26.6s)
+[17:37:55] misc/aaa_gas: ok rows=46 regular=3.3506
+[17:37:55]    (misc/aaa_gas took 0.1s)
+[17:37:56] misc/gdpnow: failed 
+[17:37:56]    error: RuntimeError: estimate not found; html near 'estimate': ontent="GDPNow forecasting model provides a &quot;nowcast&quot; of the official estimate prior to its release by estimating GDP growth using a methodology similar to the one used by the US Bureau of Economic Analysis." /> <meta name="t || onten
+[17:37:56]    (misc/gdpnow took 0.9s)
+[17:37:56] misc/cleveland_nowcast: ok rows=16 tables=3
+[17:37:56]    (misc/cleveland_nowcast took 0.2s)
+[17:37:58] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/
+[17:37:59] ism: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/ -> RuntimeError: HTTP 404 for https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/
+[17:38:07] misc/ism: failed 
+[17:38:07]    error: RuntimeError: no PMI number parsed; text near first 'PMI':  grecaptcha.ready(function() { grecaptcha.execute('6Lf3-A0aAAAAAP72ObXbJOz6cPF-VD6GwP6Zw-oP', {action: 'captcha_resp'}).then(function(token) { document.getElementById('rtoken').value = token; document.captcha_form.submit(); }); }); 
+[17:38:07]    (misc/ism took 10.9s)
+[17:38:09] misc/cboe_putcall: ok rows=52 equity_pc=0.57
+[17:38:09]    (misc/cboe_putcall took 2.3s)
+[17:38:14] misc/sp500_pe: kept_previous 
+[17:38:14]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+[17:38:14]    (misc/sp500_pe took 4.6s)
+[17:38:18] misc/shiller_cape: kept_previous 
+[17:38:18]    error: ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+[17:38:18]    (misc/shiller_cape took 4.6s)
+[17:38:23] misc/calendar: ok fomc=56 cpi=14 nfp=14
+[17:38:23]    error: cpi: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm; nfp: RuntimeError: HTTP 403 for https://www.bls.gov/schedule/news_release/empsit.htm
+[17:38:23]    (misc/calendar took 5.2s)
+[17:38:23] done: 69/90 sources ok
